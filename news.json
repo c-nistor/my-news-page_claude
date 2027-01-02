@@ -1,216 +1,360 @@
 {
-  "lastUpdated": "2027-01-01T18:36:19.058Z",
+  "lastUpdated": "2027-01-02T00:19:21.188Z",
   "regions": {
     "🌍 Global": [
       {
-        "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-        "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-        "pubDate": "Fri, 01 Jan 2027 18:19:04 +0000"
+        "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+        "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "source": "Joanna Walters (now) and Ryan Fonseca (earlier)",
+        "sourceUrl": "https://www.theguardian.com/world",
+        "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the…",
+        "pubDate": "Sat, 02 Jan 2027 00:10:03 GMT"
       },
       {
-        "title": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
-        "source": "Al Jazeera",
+        "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+        "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+        "source": "Jason Burke Jerusalem",
+        "sourceUrl": "https://www.theguardian.com/world",
+        "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new roun…",
+        "pubDate": "Fri, 01 Jan 2027 23:53:12 GMT"
+      },
+      {
+        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+        "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/world",
+        "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+        "pubDate": "Fri, 01 Jan 2027 23:42:46 GMT"
+      },
+      {
+        "title": "Trump says US and Israel have resumed strikes on Iran",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+        "pubDate": "Fri, 01 Jan 2027 23:42:40 +0000"
+      },
+      {
+        "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+        "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+        "pubDate": "Fri, 01 Jan 2027 23:37:25 +0000"
+      },
+      {
+        "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+        "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+        "pubDate": "Fri, 01 Jan 2027 23:32:57 +0000"
+      },
+      {
+        "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+        "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+        "pubDate": "Fri, 01 Jan 2027 23:14:56 +0000"
+      },
+      {
+        "title": "UK migrant crossings fall to lowest level in six years in 2026",
+        "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+        "pubDate": "Fri, 01 Jan 2027 22:52:42 +0000"
+      },
+      {
+        "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+        "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+        "source": "Edward Helmore in New York",
+        "sourceUrl": "https://www.theguardian.com/world",
+        "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday…",
+        "pubDate": "Fri, 01 Jan 2027 22:48:52 GMT"
+      },
+      {
+        "title": "Did Iran supply Cuba with drones? What we know about US claims",
+        "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+        "pubDate": "Fri, 01 Jan 2027 22:32:50 +0000"
+      },
+      {
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/world",
+        "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "pubDate": "Fri, 01 Jan 2027 22:20:53 GMT"
+      },
+      {
+        "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+        "source": "AP News",
         "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza Al Jazeera Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say BBC Israel-Gaza war news…",
-        "pubDate": "Fri, 01 Jan 2027 17:47:29 GMT"
+        "summary": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say BBC Israeli strikes in…",
+        "pubDate": "Fri, 01 Jan 2027 22:08:00 GMT"
       },
       {
-        "title": "Cuba relying on China to develop drones, US intel assessment claims",
-        "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+        "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+        "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+        "source": "Australian Associated Press",
+        "sourceUrl": "https://www.theguardian.com/world",
+        "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email, free app or daily news podcast A major manhunt is over after the publi…",
+        "pubDate": "Fri, 01 Jan 2027 21:59:00 GMT"
+      },
+      {
+        "title": "Several injured after truck explodes in New York",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
         "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
         "sourceUrl": "https://www.aljazeera.com",
-        "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
-        "pubDate": "Fri, 01 Jan 2027 17:42:13 +0000"
+        "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+        "pubDate": "Fri, 01 Jan 2027 21:49:52 +0000"
+      },
+      {
+        "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/world",
+        "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+        "pubDate": "Fri, 01 Jan 2027 21:48:47 GMT"
+      },
+      {
+        "title": "Well-preserved mosaic from the 4th century BC found at ancient high school where Aristotle taught",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1RNRmQyTEpxSmk1V3RORGdWX1E4enkwcHY1S2Rwb1RsN3ptSjZ4VGdTX05nV1h3WFlJWGZCRklYRXJOZHRZb1BTVXNaVDBFdHVmVHVuQkgyNXJPeGRBNk1qVkVZVDI2eHRnS0ZLbHEtbmwxSDRDLWxBWFB1MVMxcktIanJodmdoLS1ZclNfRHoxYzRJclRqS0xB0gGfAUFVX3lxTE9CS0tDRWQwVTNvcWlfZ3Zfd0FFdUtNVG1yUzJrNjVyR1pUdi1uT1lUYTBtdTVVVGRxRGRTbHNjX0szU1B3X3BqaXhjUjdLQ1BHcU1VcjdROW4xWDNnandrNW0yejU1Q1lSZktfVXNxei0xNlpvSGt1X1U1RmZ1UU44LXNaYXJYXzBRbjZ6d0dSZFhnaWlVaElTNkZYdHpJbw?oc=5",
+        "source": "FOX Weather",
+        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Well-preserved mosaic from the 4th century BC found at ancient high school where Aristotle taught FOX Weather Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Ma…",
+        "pubDate": "Fri, 01 Jan 2027 21:30:00 GMT"
+      },
+      {
+        "title": "French police investigate new year explosion that injured dozens",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+        "pubDate": "Fri, 01 Jan 2027 21:27:54 +0000"
+      },
+      {
+        "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU5abzVmNmFlZWdnZDBBRlVORi1CWF9DeDlSVEV3VzhZZ19BQXI4d2trcFlWZjgzNGxGV1lRa3lrNVQtRkllZERuR0FUb01yRlpxSDlxNktCZW1UT1FQUWdVMzBzRUh4bXdnbHpKUi1uamJKc1Y0NVJTQ1hNQU5NY3pBZFMxeUXSAYwBQVVfeXFMTjJGaTRKUUVab3R1Z3d0UGszYXRudDJ0R3NmT3RsTnQwbVVDZG9FYUVGYWlNUDkxcDFWZC14Umo5ajNvMVBXRmg5dmVQWjBTR09EYVM2ZEJGaTJVTFQ0UG5jVEVjYXEybnRFY1pxNnBUMzZWT29zVU15N3VnRExjYjY4ZkpaZ1RCU3FRQzg?oc=5",
+        "source": "CNBC",
+        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
+        "summary": "UK withdraws embassy staff from Iran as Trump weighs major military strikes CNBC Staff temporarily pulled out of UK embassy in Iran, says Foreign Office BBC Trump reportedly meets…",
+        "pubDate": "Fri, 01 Jan 2027 20:58:33 GMT"
       },
       {
         "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA?oc=5",
         "source": "Axios",
         "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran Axios Axios reveals Trump call with Eisenkot after president claimed he didn't discuss strikes with PM The…",
-        "pubDate": "Fri, 01 Jan 2027 17:41:12 GMT"
+        "summary": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran Axios Trump held Thursday call with Eisenkot on Iran, to again huddle with aides on potential strike The T…",
+        "pubDate": "Fri, 01 Jan 2027 20:51:37 GMT"
       },
       {
-        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-        "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+        "pubDate": "Fri, 01 Jan 2027 20:41:10 +0000"
+      },
+      {
+        "title": "Truck explosion in New York City injures eight people",
+        "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/world",
-        "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-        "pubDate": "Fri, 01 Jan 2027 17:37:50 GMT"
+        "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+        "pubDate": "Fri, 01 Jan 2027 20:38:39 GMT"
       },
       {
-        "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-        "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+        "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+        "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
         "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
         "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-        "pubDate": "Fri, 01 Jan 2027 17:33:51 +0000"
+        "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+        "pubDate": "Fri, 01 Jan 2027 20:18:34 +0000"
       },
       {
-        "title": "At Ellis Island, White Europeans enjoyed a virtual open door",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUtGZVFRSl9YQnY3SjV6ekxxQ2xJbWFHa3dqVFJvLVpQT2Fhd3N0WmQ2SFB3V1NmN3JNeVBBMnpUeU1OTFh0MHNBbG5NZ2Q1YmxmUW0xczRyV2s5cjlLYzJvRk1XU2tJMHRSZlRJWk51QUpnZ1RHczNUeEk2TjVQRzUxYlFYUEwwcVduTklJM1FfaXFqcnZDSmZhZVBoX2FYc2t5a3JYOA?oc=5",
-        "source": "The Washington Post",
+        "title": "Thousands take part in Dutch new year dive into sea",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+        "pubDate": "Fri, 01 Jan 2027 20:00:43 +0000"
+      },
+      {
+        "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+        "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com",
+        "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+        "pubDate": "Fri, 01 Jan 2027 19:59:05 +0000"
+      },
+      {
+        "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+        "source": "Reuters",
         "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
-        "summary": "At Ellis Island, White Europeans enjoyed a virtual open door The Washington Post",
-        "pubDate": "Fri, 01 Jan 2027 17:32:32 GMT"
-      },
-      {
-        "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmJDazRZb1F2RGJHRVFoUWwtcWRVZXNMYmNESjUybU1sZVR5M0ZDYzhGU2RHVVRfdzZOWmtxVEFPX2d6UVdBVXFEX3JmQXdyYXl5SjNSNEllbFlBMVlyeGthNloyRW5USUlfX3ZDbVYwc1dHdnNFd2JSeXozSzZtdnVGU2lfQWc3ck9IeElsUGhHUzllemdCemc0bHVmN28?oc=5",
-        "source": "WLWT",
-        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
-        "summary": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace WLWT New Year's Eve celebrations ring in 2027 around the world. See the photos. C…",
-        "pubDate": "Fri, 01 Jan 2027 17:28:00 GMT"
-      },
-      {
-        "title": "New Year floods and landslides hit Indonesia",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-        "pubDate": "Fri, 01 Jan 2027 17:11:11 +0000"
-      },
-      {
-        "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-        "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
-        "pubDate": "Fri, 01 Jan 2027 17:06:40 +0000"
-      },
-      {
-        "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
-        "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
-        "source": "Harriet Agerholm, Michael Goodier, Rowena Mason and Ben Quinn",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Reform’s gamepl…",
-        "pubDate": "Fri, 01 Jan 2027 17:06:05 GMT"
-      },
-      {
-        "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
-        "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
-        "source": "Ben Quinn Political correspondent",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes on hiring spr…",
-        "pubDate": "Fri, 01 Jan 2027 17:05:16 GMT"
-      },
-      {
-        "title": "Police Christmas cards prompt suspects to hand themselves in",
-        "link": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
-        "source": "Patrick Daly",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Bedfordshire police sent cards to 50 people on wanted list urging them to surrender or be arrested A select few opened their Christmas cards to discover they were on a special list…",
-        "pubDate": "Fri, 01 Jan 2027 17:02:26 GMT"
-      },
-      {
-        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
-        "link": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
-        "source": "Rowena Mason Whitehall editor",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Groom reportedly wore blue tuxedo and union flag shoes and guests were not told in advance that it was a wedding Nigel Farage has married his longtime partner, Laure Ferrari, on Ne…",
-        "pubDate": "Fri, 01 Jan 2027 16:54:55 GMT"
-      },
-      {
-        "title": "Israeli tanks advance in southern Syria on first day of 2027",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
-        "pubDate": "Fri, 01 Jan 2027 16:47:45 +0000"
-      },
-      {
-        "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
-        "link": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
-        "source": "Caroline Davies",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (…",
-        "pubDate": "Fri, 01 Jan 2027 16:46:48 GMT"
-      },
-      {
-        "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5",
-        "source": "AP News",
-        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Storm Éric slams France, snarling holiday travel with wind, rain and snow AP News Storm Eric cuts power to hundreds of thousands in France, disrupts transport Reuters Storm Eric to…",
-        "pubDate": "Fri, 01 Jan 2027 16:38:00 GMT"
-      },
-      {
-        "title": "Powerful storm threatens second tornado near Los Angeles",
-        "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/world",
-        "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-        "pubDate": "Fri, 01 Jan 2027 16:37:30 GMT"
-      },
-      {
-        "title": "Chinese astronauts ring in 2027 from orbit",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
-        "pubDate": "Fri, 01 Jan 2027 16:30:47 +0000"
-      },
-      {
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/world",
-        "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-        "pubDate": "Fri, 01 Jan 2027 16:22:45 GMT"
-      },
-      {
-        "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-        "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
-        "pubDate": "Fri, 01 Jan 2027 16:00:13 +0000"
-      },
-      {
-        "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
-        "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-        "source": "Jason Burke in Jerusalem",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials i…",
-        "pubDate": "Fri, 01 Jan 2027 15:56:35 GMT"
-      },
-      {
-        "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ?oc=5",
-        "source": "AP News",
-        "sourceUrl": "https://news.google.com/topics/CAAqKggKIiRDQkFTRlFvSUwyMHZNRGx1YlY4U0JXVnVMVlZUR2dKVlV5Z0FQAQ?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire AP News 'Every step we take is a victory': One year on from deadly Swiss ski resort fire BBC…",
-        "pubDate": "Fri, 01 Jan 2027 15:51:00 GMT"
-      },
-      {
-        "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-        "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-        "source": "Rachel Savage",
-        "sourceUrl": "https://www.theguardian.com/world",
-        "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have…",
-        "pubDate": "Fri, 01 Jan 2027 15:49:49 GMT"
-      },
-      {
-        "title": "Kashmiri man mourns 28 family members killed in avalanche",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-        "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-        "sourceUrl": "https://www.aljazeera.com",
-        "summary": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-        "pubDate": "Fri, 01 Jan 2027 15:42:13 +0000"
+        "summary": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site Reuters Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them The New York Times Aval…",
+        "pubDate": "Fri, 01 Jan 2027 19:32:25 GMT"
       }
     ],
     "🇺🇸 United States": [
+      {
+        "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3EtUmwyVDBIOTZ6d0VJWWt4Z1luVnExeWFGM2JpcE5vVWw1U2ZTWlpsTFJHY2xsZVU1b2pwX24xb1EyZlNpTTAwY0Q2ODZrZjZRcGxUckdwcjByWDZBcHpuV3IyR3A1N045SW1vSHJoU2s0ZllrWmNWc0pJOTd0cDRpS0xxMEtkeHlBS1F3ZHJibmM2dFFDMFQ2OA?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes The New York Times",
+        "pubDate": "Fri, 01 Jan 2027 23:45:41 GMT"
+      },
       {
         "title": "Baylor-Missouri on-field fight leads to 8 ejections near end of Texas Bowl",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWng3WjdrSl9sYmNhVkgyLThNNWJNaW4wZHBJdXFZUkVCUlZ0S2hjVkx6dEVCc21td0VQaExremRER2Z0Y1llMDhoMFJJcVZRdlAwaFhKWS1NWlBWZW1rOUM1aDlOTzNCVFJlLVVpZ3k3RzBJMU9jdnB1UFI3VU1CdjdhcURTWnYtTFROMUNZcjBKd0QzbnA5Q0dNNV9XT1J2QWlWTTRZbw?oc=5",
         "source": "The New York Times",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
         "summary": "Baylor-Missouri on-field fight leads to 8 ejections near end of Texas Bowl The New York Times",
-        "pubDate": "Fri, 01 Jan 2027 18:00:40 GMT"
+        "pubDate": "Fri, 01 Jan 2027 23:32:24 GMT"
+      },
+      {
+        "title": "Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MRzRyS3NkSmlmb2pLcUhDRmE3aHhfc0sxT3lOdE1pWWx6NzVpb0xtLXkwZjZ3MUhBb3F4dGJsRF8tZGdGVFpjckVLc3dzRVdoVG11YkU0OXFtUE9pQlFFWFZ3ZHo3eDFTcWRkR3hlSDJEc3lTTVA0QktzZw?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind The New York Times",
+        "pubDate": "Fri, 01 Jan 2027 23:04:55 GMT"
+      },
+      {
+        "title": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlpxR1FUYXowUjZpQ3BTaVhMRklmenpYRGI0OXBGUW41dVhhcHZ4cXRDS3FwRW02VHRaeVd6UjktVGxROFExbF9iOXdkY0xaUFp4cklqdVI2LUEwN2JMUk1ycmJ3Qk0tY3c5cmwyaFFlb2w3ZnB6cnlCZkpLMC1HbVBTM2gxTEoxdGNmMk9renNzYl9KSkV1THRFWDRuMGRzQXYtU0I1aE5aWVk?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries The New York Times",
+        "pubDate": "Fri, 01 Jan 2027 22:55:25 GMT"
+      },
+      {
+        "title": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taTFxcmRDNEpwdXU4N3h0alhieHlMWHNfQkNOZTR3MXdZdjd4UlYxVnUwT0Z1bllaSXk3NnV3S3VxeXQzaDBLakV0SUtQWWJIem1CNnBVZkVSTlRUS2J3SS0xXzAzcEU1M3c?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport CNN",
+        "pubDate": "Fri, 01 Jan 2027 22:35:09 GMT"
+      },
+      {
+        "title": "World Juniors 2027 standouts - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQV3FRYzh6RGxpZ3FpMUpxcjdyY3FPYU9BN3d4S01XQThheDFwejAtTk5MMzluLUpSZXFkemNOZGFfb1RWckRjMjYtVjUxZ1Zkc2RtZlBuNm05ZHRrOHVfMkV1aWYtblRMSDlGX1loWlRpOHRyaWtNRjlOSmRyeGJ5QWdKSFZIYkp3bXdid1hmeXNiV3I0MDcwc3lTajBSVHFhRUJxZFlOQ1U3ZjFyTDNfYnRtdFM5LWxfNm83eV94dncySm9XZkFkRkFQeV9pQ1RacnhOLVdRMzRSNldMREhHdkFVUUJVWC0xLUtvM1Nwald5ZGN3a09HR2Vob0VkdWIwTm93cmctcEZzdE51ZVJZ?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "World Juniors 2027 standouts - The New York Times The New York Times",
+        "pubDate": "Fri, 01 Jan 2027 21:46:29 GMT"
+      },
+      {
+        "title": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeENMdlZJT3ZwTWVSM2Uzd2E3LXFxYmxWajJPQURodGREYkF4OFpqWjZKSzVrcWlHUEhnSGd3MVY2OFNwVmlxb241c1lvbk5tMzJhbkZ4NHdaY0hoMHhGaXpBS1kwTU5RVkNlTUtjUlJZTjV4YmFnLVhOUkdSX29FMVJzRXU?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says CNN",
+        "pubDate": "Fri, 01 Jan 2027 21:34:39 GMT"
+      },
+      {
+        "title": "Life-threatening flooding rain spreads across Southern California",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa09BSjJjZ2cwRzJVTVpSaTZoLTB1aHp2VHI5ekQ2VFdpaTlPR1NoTGJob2otVzYyVlBxZHV4RWNEOWRVZHJXMEVCN3VNVGxWbURqNkJHdDRSdW1rN2hmc3djc3lXeGNIYzN1cnVQLUpmVHJaQU9sWk16ZGJqbklqLQ?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Life-threatening flooding rain spreads across Southern California CNN",
+        "pubDate": "Fri, 01 Jan 2027 21:24:12 GMT"
+      },
+      {
+        "title": "Georgia vs. BYU expert predictions: Can the Cougars pull off a stunning Peach Bowl upset?",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3RiT21FT1M1eE96ejdEOFVKZmN6OVY3SFpSeVd0MURzZUZ5ODEtcjRvUWxfZDNySExRczdSNHZiRUFmZG1RdkxqRTltQ1EtRldjRm9IZVB5U2E3TEp6THFBUkh5VmpZcEhqaExTOThIUWMxc2YxZlJfWWlmWlFVRkdjcHRmVlVsdEgxeXpnZ0pjZw?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Georgia vs. BYU expert predictions: Can the Cougars pull off a stunning Peach Bowl upset? The New York Times",
+        "pubDate": "Fri, 01 Jan 2027 20:57:08 GMT"
+      },
+      {
+        "title": "Iowa dragged Notre Dame into the Cotton Bowl fight it wanted, but Irish live up to hype",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMEhPRkdNOGdvYkVETHdIcjhoWHQ4ZjMtb0UwYXk0RUs0OVM1S201aGNiWnh4dmZuUWFxdW9YX0N1MGpvdzN2MTI1UHhOVHdIVHIyT25oTUg5dDZzQXJMMXVGUDJrd2MxbHdBWWdhWjRySUtBVlM5VTFkMWNVLWFid3VyTS1ZUm1CUGlRTk5SYkphSEdtWnl0aQ?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Iowa dragged Notre Dame into the Cotton Bowl fight it wanted, but Irish live up to hype The New York Times",
+        "pubDate": "Fri, 01 Jan 2027 20:29:00 GMT"
+      },
+      {
+        "title": "Swimmers around the world celebrate new year with icy plunge",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeXNTY2xrb09LMElUUGRVRXpvNEd2N1JPaXBkYmNRSmdYLWxfVHV1V3JEMklSamRiblMtbTM4cE5yUDNycTYxTW1HakxDeGZ5NlY2M3lLZWVjRTJVUmFnX0tvd2VQRzI0SndGVXZ1N1lYY2p0b082SFgtemVXM3ZMM2RpbnlwdkxJd3lSWEZCWFR3M3h1ekNfdUN4QTdsQQ?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Swimmers around the world celebrate new year with icy plunge CNN",
+        "pubDate": "Fri, 01 Jan 2027 19:50:08 GMT"
+      },
+      {
+        "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tZUFaWF9GU05yQjM1QWhkV05DRmFlbDRqUFJ4OWUtNFlNZ3RsS3c0WDFLZWhVenBoc0RycWxkYy1sd0IzbXVOd3BsaDNlRzJHQkxNTU5BNTRMMGl6eHRlOFJpRkVqTmt1bVJGcWN0cG9rZDQ?oc=5",
+        "source": "CBC",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "New Year starts in California with more drenching rains and blizzard conditions in mountains CBC",
+        "pubDate": "Fri, 01 Jan 2027 19:37:56 GMT"
+      },
+      {
+        "title": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks CNN",
+        "pubDate": "Fri, 01 Jan 2027 19:28:04 GMT"
+      },
+      {
+        "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkRsSUxoTkd6X2dtOHhOYndMM21lTEZnYUJBd2tNaDdCUEFmLV8tNENOYUNfNlFCUkM2ZUxoSDJ0NGJFNncycXMzaVFTMUVoU0l4YzdwNnNJZ0daMk9UMWhlcXRzV1MxN1ZVNFlVSFE5RmJtaHo1eS1OX183MDZ2cWkwcTZLWGg1RmY4TGI1LTkzYlRwalZPUjFibFBQOUdPakFuelNR?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor CNN",
+        "pubDate": "Fri, 01 Jan 2027 19:20:54 GMT"
+      },
+      {
+        "title": "Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jZHFKLVlNcUVJa3BPckFzVXZiSEJzVjctUFdKaDBmd2VBYXBDbU1kVjgyUnVMbzVnMGt5V0NVREg3cjJMNFJpSVU2MXBBN1AwdzNTbkczZWR4MDBNU2tucHIydHJTdmlHX2U2cjN4V0I?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert The New York Times",
+        "pubDate": "Fri, 01 Jan 2027 19:12:22 GMT"
+      },
+      {
+        "title": "57 Signed NHL jerseys, replica Stanley Cup stolen from B.C. car dealership: RCMP",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzJ6YVctMXFFZXJ4a0w1NDNHa1FETkpTbGFRZXJmRC1wR0t6ZHkzTmVRdU5KdEZxMHBJcFl3cDdCVXdtVmdfRXdCcG5Ud01nRGEzT2owNzJzaVBoRk9yT2paNnNqdHBYcHVLX09QZU5yaGZHdHRHa0wtSVJtVVJKRThCeTJJd2VCLTIyYmtER3k5SXdmS1Nz?oc=5",
+        "source": "CBC",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "57 Signed NHL jerseys, replica Stanley Cup stolen from B.C. car dealership: RCMP CBC",
+        "pubDate": "Fri, 01 Jan 2027 19:09:28 GMT"
+      },
+      {
+        "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUmgzdGZuTTEtNWxjYVlPZUhrODRfVzY1LWtuUWF4Nk1DLUNocmJLMDU3NmU2WDZMRThMejdlUjRZdlUwRFRvclBtLWhiLUJDMjVwRzE1S2JtQ1FWd3NIa0w3LTVQQmk4bTNEaFU3MWpJRm44dHUwVWJZUmZMVzhTR2N0RFNQY0VQdUN2LUhtYW5reVhweVE?oc=5",
+        "source": "CBS News",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Rose Bowl Game postponed to Saturday amid Southern California storm CBS News",
+        "pubDate": "Fri, 01 Jan 2027 18:55:00 GMT"
+      },
+      {
+        "title": "Potential 2028 Democratic contenders sharply divided over Trump scholarship program",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmlqbDB1UVhfUlA5OG9vZHFkdjUyUTBReW02TC1Va3VpcmxrSjVqcmE4anZVRkdYNk9iSzhtS3dkZ3ZtWkFpZndUVmdqU083anlEZXFrLWZERjR0YzNYemhabUN4eUVNX1BsMVptMVowMUJvT0RoU0NLRE1UM1BVcmJxcFBlbzRwejhleQ?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Potential 2028 Democratic contenders sharply divided over Trump scholarship program CNN",
+        "pubDate": "Fri, 01 Jan 2027 18:28:29 GMT"
+      },
+      {
+        "title": "Nottingham Forest have £20m bid rejected for Ipswich Town defender Leif Davis - The Athletic",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSFJaTlNleWFudDNBb0NvbkJlNlQ3OWpGZzVSbEZFMTdvZ1dRSktuTGZtNmY4UTIxcEhSenJxMkRla3VBR2NDS0xheFNUUmlSQS1Vay0xUTNubktJcnhBUmlGYkRJamhneTB6YWljaUJGcHNNcTRJWk9zeDd6dWtmbUlMN0dnYVhGWFdGRDROM3NfTDE5dGVqN0pOMlNZRU9SSjVpWi1CeUtCc250Unc?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Nottingham Forest have £20m bid rejected for Ipswich Town defender Leif Davis - The Athletic The New York Times",
+        "pubDate": "Fri, 01 Jan 2027 17:50:22 GMT"
       },
       {
         "title": "US intelligence letter stops short of calling Cuba’s drone program a direct threat to the homeland",
@@ -221,6 +365,14 @@
         "pubDate": "Fri, 01 Jan 2027 17:45:54 GMT"
       },
       {
+        "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNlV6dkRQMVg0enJvWXAyM1M3dm9FelBYVXMtU1AwU21ZVnRRSjhvdk5SMzN2a3BSWE9rdjVHTW1NWDFJMkprOWd3YVQwN2Z0VU9tQ252ME9GVm5rS1JzU1hqVkhGellyNkN0QTM0dElld2o5YkQ4QlZWYzVaSnhrYUtMeV93TFB3aUE?oc=5",
+        "source": "CBC",
+        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
+        "summary": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations CBC",
+        "pubDate": "Fri, 01 Jan 2027 17:17:55 GMT"
+      },
+      {
         "title": "Rose Bowl plans unchanged despite Rose Parade’s first-ever weather delay - The Athletic",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm5kWnh1LXpxYXRqa3pWSktHd05YMjZMV3hNeTdCVlgtVDA4V0dsMFlDTTd4QUJhdTlscEZaTEtTRktyaFdaNE5fYVlDU3hpM21JV3Vjd1ZnMDZva0FJOVh1RHY4TTRkVXlSVl9PX1laRnRwVWNDdTNETGxRQlFEWTMtdnN3NG5ZU2Y3RGxlSmE1YmM?oc=5",
         "source": "The New York Times",
@@ -229,12 +381,12 @@
         "pubDate": "Fri, 01 Jan 2027 16:12:00 GMT"
       },
       {
-        "title": "World Juniors 2027 standouts - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQV3FRYzh6RGxpZ3FpMUpxcjdyY3FPYU9BN3d4S01XQThheDFwejAtTk5MMzluLUpSZXFkemNOZGFfb1RWckRjMjYtVjUxZ1Zkc2RtZlBuNm05ZHRrOHVfMkV1aWYtblRMSDlGX1loWlRpOHRyaWtNRjlOSmRyeGJ5QWdKSFZIYkp3bXdid1hmeXNiV3I0MDcwc3lTajBSVHFhRUJxZFlOQ1U3ZjFyTDNfYnRtdFM5LWxfNm83eV94dncySm9XZkFkRkFQeV9pQ1RacnhOLVdRMzRSNldMREhHdkFVUUJVWC0xLUtvM1Nwald5ZGN3a09HR2Vob0VkdWIwTm93cmctcEZzdE51ZVJZ?oc=5",
-        "source": "The New York Times",
+        "title": "7 people hurt in New Year's Eve party shooting in Pittsburgh neighborhood",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlBTRmRHRmNVSXg3Z0JOX19abm9xSkJBdzZWa3ozUTkwcVVTc3RaNjNIY2NXVWg3VHJfQnRhenJWZnJrcDk0Rjc3Mk94dlZaeTYyVHNMemRwN01ocUt0NnRpd1hjb2R5bElaT19VYkJSS1dMQk01dWtjV09VZUc5YnhvTlVSa1pNWHpwb1R5T2xfczVGZ21qcURKSExkcFVP?oc=5",
+        "source": "CBS News",
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "World Juniors 2027 standouts - The New York Times The New York Times",
-        "pubDate": "Fri, 01 Jan 2027 15:32:01 GMT"
+        "summary": "7 people hurt in New Year's Eve party shooting in Pittsburgh neighborhood CBS News",
+        "pubDate": "Fri, 01 Jan 2027 15:23:48 GMT"
       },
       {
         "title": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say",
@@ -251,378 +403,290 @@
         "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
         "summary": "Stories They Don’t Tell at the Lucas Museum The New York Times",
         "pubDate": "Fri, 01 Jan 2027 14:57:00 GMT"
-      },
-      {
-        "title": "New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tQmpfQld0MGhHMjcyMHk0ZEo3Q0dzWWpqcjh0UVB6M2NfaUZtc1lfcDVkbVNvZmpfaXhDX09TeGFOblg4WnFaZEROUXRHUm9TVzZua3ZLbnM2bEVyakFWWHRzUW5zMlE?oc=5",
-        "source": "CBS News",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more CBS News",
-        "pubDate": "Fri, 01 Jan 2027 14:43:00 GMT"
-      },
-      {
-        "title": "Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUVLeHRFTWc3UzFjQ1F5cE9xbm4wVHNZXzhWTDFnS3RmUmp4RHVTeFhwc1M0eXcxYzN2d2o2WkdGcUFNQlBZLUJsSV81cUs3MlpLa0Zfc21pMzB5WGstaTRMYlZKX2hhdDFibUx6eWNJM0hUd0Y1SjQ4U2wxOE9XbEVFOA?oc=5",
-        "source": "CBC",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir CBC",
-        "pubDate": "Fri, 01 Jan 2027 14:32:54 GMT"
-      },
-      {
-        "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oblhJdXExWFRxdmZ3dWg3YS1LalhERFZKX3pnX203aEJLZTc0dVNCcUFaNjJEdEFwLW1sRUJCMDFaRE93Q0Fna2xQRHVqaVY0M21IdmdMVjc1RjBuRUJFOEZXaEdWZm4ybW44VzlOd0xlYk9N?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes CNN",
-        "pubDate": "Fri, 01 Jan 2027 14:00:57 GMT"
-      },
-      {
-        "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0xlNUZ5d2Y5YUN1OG5KNzhlRmRqalJaZXFybS04WXl6OXVkVFphSE1CUElMVnhaRm5kZDRrMWNZR2NQRW55TTk3UHJSVXRlWGhYRGxPamQ1UXJyT1cwS2FkN1Jsd3BxT2RfT0htcFhWUGNWelVEV2J4MTd3QlhyUGtlQU9SR3g0a0NjNjJPVGhQbXB0Wnh2SGs0RFJmUXdneV91YVl1SHhSRXVkcEQwSkVRMjRWcWNYQUE?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group. The New York Times",
-        "pubDate": "Fri, 01 Jan 2027 14:00:05 GMT"
-      },
-      {
-        "title": "California Tornado Sends a Man Tumbling in His Trailer",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnJqbUYxZ1hIUF9FemdYUzNBaVo0ZHBhTXhzWFJ3aW5wc3lKMlBELVMzMUloWkpJMmFUT0pXNWlFaTl5V0tpQkZ4YnhiNFdsdzVfRElDYzVPb29adXc2NEVoQjdkRnI3anBrYmJKUGVEM1NGZi16U2tqTmJienFwX2xreWFhOWNCd3RTQQ?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "California Tornado Sends a Man Tumbling in His Trailer The New York Times",
-        "pubDate": "Fri, 01 Jan 2027 13:48:21 GMT"
-      },
-      {
-        "title": "Liverpool head coach Andoni Iraola allays fears over Bradley Barcola injury - The Athletic",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJoOXFLZ2ExYVdIenlhaTNhZ0RGUldmU1VDcWQ5X1pVZmFNMWNmX0I4R2xOYnoyRWZHY3hONTNkbDRKSDZxeDVBRjIwcXJ2UFVCM1VmcDh5Q1RNTkF0RGlENG1FSGotR2ZtRkhEV3ZZOU4wSUJMa09yVkVsbXlJS3lHOGZKZ1dJR1cyY3E1SWRKNnY2?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Liverpool head coach Andoni Iraola allays fears over Bradley Barcola injury - The Athletic The New York Times",
-        "pubDate": "Fri, 01 Jan 2027 13:30:35 GMT"
-      },
-      {
-        "title": "Bryan Kohberger \"seemed really freaked out\" and talked a lot about Idaho murders before his arrest, sister tells FBI",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeGsySkJJaE9VUlZCWDJJelM1SF9hSlF3QjFSSk5EbEdYMGxXNXM4WS1VVkJiMUx2UVVzUEFMUE5yMHhqVnlKRFR3U2lsekxmaHE1UkZGSmxVR1liX0dPR01MZmFIX3luSndfTml4S2hndWNlTlA3WVJJcElvc3JhcTlIM2NlcFNfcFE0Z2x2ZE1rV2hIUGdIeQ?oc=5",
-        "source": "CBS News",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Bryan Kohberger \"seemed really freaked out\" and talked a lot about Idaho murders before his arrest, sister tells FBI CBS News",
-        "pubDate": "Fri, 01 Jan 2027 13:19:51 GMT"
-      },
-      {
-        "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMTdMRXl5bDBIb2VxNHk4VVd4NnJXeVBvdWhiSldtLW1xbGdjRjJCWUkxdURsRy1WdGZEa2hseFQ4SVdNRGxxaEdHd0ZzWXM3LVZzcjZmRGdOdE9iLTlVUFNISUc4anJCeXQwXzBXMTdKdTkzQWdBNk5hMlp0LW9qa2Nn?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say The New York Times",
-        "pubDate": "Fri, 01 Jan 2027 13:16:34 GMT"
-      },
-      {
-        "title": "The Seahawks are surging, and Quenton Nelson is a big reason why - The Athletic",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTJKMTZaSHpaaDVvZTBpNU9BREExdm1fWEZxcXN6Ty1tQzFpUE1Yd2ZMT2wzeHcxcGRNLWU5cFEyMExfYWw5SEc5YWlmUGdZbWhmVFVqbEEyeDBRbDJKZExXbjBwdzlEdmhNY252cmFyamVaa2NXcnplU2JocE5HSnIydXBIei1JMmRXQ2FTUFRsQQ?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "The Seahawks are surging, and Quenton Nelson is a big reason why - The Athletic The New York Times",
-        "pubDate": "Fri, 01 Jan 2027 13:00:38 GMT"
-      },
-      {
-        "title": "Biggest Trump Lawsuits To Watch In 2027—Including BBC, E. Jean Carroll And More",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOejA3N0o3MUtyVFhOaThrNHk4c2J2cnRrOTVqMWpiN2h3RndYcTRwb0NVMVpDaHRKaVpYQjB1UUNLVnVCQm5uQ0EzNVpCQWF2VENrenF0VWhqYU42bWtPdnlnS1FxLTAtVS00bHpwUXZLLVpMTXlkdUwzaEZoR0RRaXA4bkpva3BaaGktZGoycmZoT2JEWVVwSFNtYXVYNUU1Wm9Lb3ZUaDB6cC0zUFplN1dFSmhCRmhFSkE?oc=5",
-        "source": "Forbes",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Biggest Trump Lawsuits To Watch In 2027—Including BBC, E. Jean Carroll And More Forbes",
-        "pubDate": "Fri, 01 Jan 2027 13:00:00 GMT"
-      },
-      {
-        "title": "Iran denies sending weapons to Cuba following U.S. claim: \"Absolutely a lie\"",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfQTBjSk5WQU5RTUE1X25XdjBSRi14SHotWFFhZzV1a2h3bnBGSTBoX1hRSm1FTk50eEdjdHptclVaVDhzOUhOWlU3dHlmM2pGYUJrUHRXUjhRTVhfeU91OWRLOXVkcEZkLWVvbDg4QQ?oc=5",
-        "source": "CBS News",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Iran denies sending weapons to Cuba following U.S. claim: \"Absolutely a lie\" CBS News",
-        "pubDate": "Fri, 01 Jan 2027 12:30:23 GMT"
-      },
-      {
-        "title": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbGhYSmxWdnY5cUFRN1hGVnlSUkZpTS1tUzZBZHdRX3NTemtOQWZXeDdvdWhzWVRab1NHcFg0cTVZUTd6LVJuaHIwMWdHd1JqeEhZQnlnLUpPOTA5cWVGSGJtZ0w4NjN2R0ZSQzAxUmtxcHFUbWxabm1n?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest CNN",
-        "pubDate": "Fri, 01 Jan 2027 12:26:57 GMT"
-      },
-      {
-        "title": "Re-ranking all 157 Premier League signings from the summer transfer window - The Athletic",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGl4b0tmX0hYQ2lIV2UtLUt3b042ZlFZcG5XNEpkNEtoSlRzcTBGb01Vb1BoWHZmbmpOaTJFUjU3NHVKVjBuOHlJWlBNYV83TlBUNE1jNVlsRzh1cXB6Uy1XVTNxV2ZFWTVVaFRjZWIwY1JvZmRocUh4Mnc5Tl9KTDdoRXBUbnhfZ09HVFI0MmtOaGNsUHZDM1IxZw?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Re-ranking all 157 Premier League signings from the summer transfer window - The Athletic The New York Times",
-        "pubDate": "Fri, 01 Jan 2027 12:24:00 GMT"
-      },
-      {
-        "title": "John Connolly Jr., the ex-FBI agent convicted of tipping off ‘Whitey’ Bulger, dies",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fX0p6dHFWcElGSzhCTkM3MENzMHpnb24xNjlfZHR2cnJscndIQUdHRXZ0aEN6YnNSZE9kWC1TM1h2N2E4Q3l5ekxRRkp4WlVQcU1oallJVWtCaEUxN3U3c1JSd0lwMVBhckhWTldGcDNLdEFUcjFZMw?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "John Connolly Jr., the ex-FBI agent convicted of tipping off ‘Whitey’ Bulger, dies CNN",
-        "pubDate": "Fri, 01 Jan 2027 12:11:38 GMT"
-      },
-      {
-        "title": "Nebraska 2027 predictions: Meeting Indiana in Arrowhead, another NCAA Tournament win and more - The Athletic",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPemI2TWZYN2ZYR1BtclpjdV9wR1RzanA3cXlFT1VQX0NyakRFTjNwMjNlTXFEbHpBeFR5Y01pamlEc1RJTl9vRFYzcDJvUF82WXlHSUNaak1GMlVEeHViaGpvdXVqcF9kcGtZTUpzc0ItY2V0ZlZxTE5OYVU4NU94SHpaeWpxX003NFdqeEJ4TTZ6MmJxc3VNVXZJczlsSHNRV0hpN05Vb1M3WmtSd2c?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Nebraska 2027 predictions: Meeting Indiana in Arrowhead, another NCAA Tournament win and more - The Athletic The New York Times",
-        "pubDate": "Fri, 01 Jan 2027 12:00:40 GMT"
-      },
-      {
-        "title": "\"Cyber winter\" is here, experts warn, as AI-driven attacks surge worldwide",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnN3ZkFJb2ZCVGVKU1p1cG5Ed2poT3RscWFLbEVTNHhTUUY0OXhlYzdNQWxLcklLWTRBamtxcXRVMjBwaHhNVFAyd0EtZjAwdXBNcG5SazJvUnljbnJtOWhnT1dtNWhGRzcyMFNhUFcxd3VDT3ZUb2kxa2tVWTktXy1GNGdDS2c?oc=5",
-        "source": "CBS News",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "\"Cyber winter\" is here, experts warn, as AI-driven attacks surge worldwide CBS News",
-        "pubDate": "Fri, 01 Jan 2027 12:00:00 GMT"
-      },
-      {
-        "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXo4Rm4tSnNmYlBDRWFJeDhYTS1TdWI2ZXNHZllqaE03VEttQkpJZ0NIUFR5SWxpV2NraE9TUmdYcXA1b1RZQUczZGRyWUM5dDRFalJSZW1yVHp2UnMzZHpHSGRWUHRRVVBPX0pMdk44QVoxdXVMbEd5dG1SMzAtWA?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65 CNN",
-        "pubDate": "Fri, 01 Jan 2027 11:42:25 GMT"
-      },
-      {
-        "title": "Extreme weather batters California on New Year’s Eve",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkxXRVJxT3ptZXdrN1hLaGlWR0pGTzhfQmhLUE1UVGptVWc5M3RoVWotS09Ka1VuOGtZUjN1Qy1RQ0RkTVBRNDNsTTc3bTRBVDZ0aGNzeDBQbVV0VTMza04wOXdQR0RGMUtjaDFpWDdtekJYNlQ3aDhLUjVMQVlILUc4R2pTdEJMTkZ1b0tLVzVpTzN2SzRXTW5STmV4Qjh4cUltS2UtZ1BObHlE?oc=5",
-        "source": "CNN",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Extreme weather batters California on New Year’s Eve CNN",
-        "pubDate": "Fri, 01 Jan 2027 11:04:00 GMT"
-      },
-      {
-        "title": "Opinion | J.K. Rowling, Her Books and Her Beliefs",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBV0NwaWJWLVBqSzhJNVlVdEc5NDA5QXl2b2FuUFlHbmVkWVJpQUxfTUhwZEtiaEUtdXIwWHBKdENBVFhGTTRKa3kwRkY5Znl6S2xFX2I1Q2RoYldjTUkxOTU1REhDQngtc3I4T013SzdYOTVPUTMw?oc=5",
-        "source": "The New York Times",
-        "sourceUrl": "https://news.google.com/search?q=when:1d+(site:cnn.com+OR+site:nytimes.com+OR+site:economist.com+OR+site:cbsnews.com+OR+site:cbc.ca+OR+site:forbes.com)&hl=en-US&gl=US&ceid=US:en",
-        "summary": "Opinion | J.K. Rowling, Her Books and Her Beliefs The New York Times",
-        "pubDate": "Fri, 01 Jan 2027 11:00:31 GMT"
       }
     ],
     "🇪🇺 Europe": [
       {
-        "title": "Iowa vs. Notre Dame live updates, score: Follow College Football Playoff quarterfinals on New Year's Day",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUHJhMWZQSlJ5QVhRZGxuaVdvQnhrb2VvclQ2VXRJRG5mRF9vM3pJbWtUbGh4ckJMdjliZVlhaXNXa1FhMVJSVlN2SF91OVVrblpSYWVOc2w3bVk1bENOSlZVRDc1OHVGM2tNSWRyOVVoQnN3VEItb0Z0WHB3b1o0MDF0NFBMOGRGcXRoOWJEbmxLRVNHZE00cU5SaGVZQ21tZU94bUFzQVpONnpoMTFNVkhBVmplc2xrLXVyQ25fZFRrWl9TOEVCOWVwc3hrQS1lYW0xMFc3S1VicGNWbjMzUVVjZHhUUHd0VTdNdkUtSjVSMEdH?oc=5",
+        "title": "BYU vs. Georgia live updates, score: Follow College Football Playoff quarterfinals on New Year's Day",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObVpFZUg0RVdTQlBIUEQ4Y0VkSVhQLXU5d1RfVzk4T0tKZ0VRdEx5MWowSm5uWVdjUloyMjh1SWRvTVVBLVBZQW0yc1J1el9UQjB0SzJuNlF1YTNrZWZQN09BczVKUWdHRU9xa1dOUkRyR2hjR3pYNEZXY2lIeGx0Skh3MG5DVGhTQWt3eUFDaHE3aUJoYlNpdkJQTU93cTNqQlRWZmRRMEFEdTRReXJ6ZmFvT2E5VFVfdlE0eFhrN2x1b2pUOVR4eEx0YjdReklZUXZERnc1RXZtZ1RjbERpSzM1bVpMYXBwLTZPTEdEbw?oc=5",
         "source": "Yahoo Sports",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Iowa vs. Notre Dame live updates, score: Follow College Football Playoff quarterfinals on New Year's Day Yahoo Sports How to Watch Iowa vs. Notre Dame: CFP Cotton Bowl TV Channel,…",
-        "pubDate": "Fri, 01 Jan 2027 18:19:43 GMT"
+        "summary": "BYU vs. Georgia live updates, score: Follow College Football Playoff quarterfinals on New Year's Day Yahoo Sports BYU vs. Georgia live updates: College Football Playoff Peach Bowl…",
+        "pubDate": "Sat, 02 Jan 2027 00:10:00 GMT"
       },
       {
-        "title": "Bryan Kohberger’s sister learned of his arrest during FBI interview: Audio",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWFrc2d6WUFNMm1WWXVuMGxZZk5EYmwxSTNTME9qTlR5TUR3MEF4NEE3OHlWeG1xeUJwWnRQZWxVQW53N0hETjdsVk1GVjE1RWs0Ump1RXFZNWk2WVI0aFV3dzRDYmdmVGl2aW1fUUlEdkZBRlFtYzBPV3lMNjlmZUpzSUxjTFlWbTRQNzJwLVBaRXJ0aS1FaV9OONIBoAFBVV95cUxQQV9kbHpmcmljdl8wZ3JSeC1IcDlCNHZwb1RlRVhsaGNRWmgzckREQjFzNm1CeXZpR0U0ekxrakdWRXZoYVBxMjhCUE5PemdoMm9JZlBVMlhzWTFucVE1enVYaEdvU3hwSjE0OW5YWmRHOFBGNldFUkQ3eFFucnRmZDV1cU1HeVRwMXBHZ1dYYk1McnJGdDVoQnBZV1NPaTZw?oc=5",
-        "source": "NewsNation",
+        "title": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkJDRXVSTXRGbmxpVVNZc2VtMDV5ME5Fa2R3N1Z1R2ZkczVBMmxnU3R2ZTJwMnVPeFNyUk4xVkJ5SW5YbXRWNXlyVnFGbmN4MXNEMW1UUTdwd2VXQkxfMkxSLXlBSTFZQVdRczNXVjBxWm1XYUFfbTFkb0lCc3BzT0l0TkoyLW9LdzNyRElNUzJtMlhYdFA2YUVtV200TTNWQS1oVXhtajhMREJXRWdrSTZBMUpPTWc0?oc=5",
+        "source": "Los Angeles Times",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Bryan Kohberger’s sister learned of his arrest during FBI interview: Audio NewsNation Bryan Kohberger \"seemed really freaked out\" and talked a lot about Idaho murders before his ar…",
-        "pubDate": "Fri, 01 Jan 2027 18:15:14 GMT"
+        "summary": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more Los Angeles Times California supreme court blocks Newsom’s mass commutations for d…",
+        "pubDate": "Fri, 01 Jan 2027 23:38:00 GMT"
       },
       {
-        "title": "Cuba says drones built at bombed military site were strictly for defense",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
-        "source": "Reuters",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Cuba says drones built at bombed military site were strictly for defense Reuters Cuba, Nicaragua depending on China for drone systems, US intelligence says CNBC Cuba says drones ma…",
-        "pubDate": "Fri, 01 Jan 2027 17:51:08 GMT"
-      },
-      {
-        "title": "East Village box truck explosion injures 5 on East 10th Street",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVVNM1ZYNnNXUldaeG0wYVU4UGNsaWdNUjBDeDRxY1VrZGwzcmF4bU9qeFlIcnpVQ3N0Y2k1MWI4ZDBZVW1ZRDRQeXdMOXVIV09vNmVrcGR0R1BvMHY2azRHdGRvSXdRMGZGWVdQSEZaR1hoVEdmUi1JT2lRQTZCVVNaTXZoY0Q5alBFekUyc3l2UdIBlwFBVV95cUxQWnBiZkc1TlppQXhXUHk0el8ySXhpLTljODdKVXpOcXc5aDBlWUZOdENEWnBNNTJuYnpqbHpWZjlUTUdNZEVyb0drRzVrc05DVDlfdXFBMTBDV1h4Q3QyWUoxa1FpdXloLTE0aWstdlVqZlU1UlJoY19LbkZqcE1yRExzY1lUazZSb2w1dm1kX3NGdkVSSWln?oc=5",
-        "source": "ABC7 New York",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "East Village box truck explosion injures 5 on East 10th Street ABC7 New York Three hospitalized after truck explodes in New York City, sources say NBC News FDNY: 3 taken to hospita…",
-        "pubDate": "Fri, 01 Jan 2027 17:48:45 GMT"
-      },
-      {
-        "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2RITnI1TnJfbTNhNXRzc25Ya3RDN3hUS1V5TzA1Z2p2NlQyTW05NklGYVhlSFYzdE9MdE9HNUpuSFJyU2ZjaHRiMWM3MUVQSFhwdzBYeW9VWHFaUGRUTzQzR2l4M24zZUFnVWR4WTJ0OEVBUGVUel9vUkNBRmxtcVBncFZtS2RtLWJ4TkxISHZyS2NVZEdIRFNKUjhsWEdtREhURUtsSnNuRWV0MTRVaDRyckszM3NXYWNZVlZad0NVbmtZaVo5cDVqcmtRRzVfRTZzbkJn?oc=5",
-        "source": "The Guardian",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call The Guardian",
-        "pubDate": "Fri, 01 Jan 2027 17:38:00 GMT"
-      },
-      {
-        "title": "Rose Bowl weather updates: How will storms affect Texas vs Wake Forest CFP game?",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVRRSzg4d2xIbVNtQ29FSFNCT1dUaEFITXlPTGtKeEFmaFJJQnExc0Jpc3NoQUt3UkFXb0xsLWJ0bHhkTGNJTUpUYjVHYWRnT0hHR3lkQTZWNl9kc1lMTVpEdklLS3VYX1V0YVVEeTRhN0c0cUpfNG9QWjNTTFNua1dORlBneS1ldXFNSVpRaFFGQ0UtRkxvcVZGWFVpUGpZbW16ZU9FVUhHRDhpZTVUQk9rYUxCbnMxQXloVy1MRVYtMjg0X3JTRFdObHlzc2Ni?oc=5",
-        "source": "USA Today",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Rose Bowl weather updates: How will storms affect Texas vs Wake Forest CFP game? USA Today Weather Updates Tournament of Roses Rose Bowl weather allows teams to scrap usual game-ba…",
-        "pubDate": "Fri, 01 Jan 2027 17:38:00 GMT"
-      },
-      {
-        "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmJDazRZb1F2RGJHRVFoUWwtcWRVZXNMYmNESjUybU1sZVR5M0ZDYzhGU2RHVVRfdzZOWmtxVEFPX2d6UVdBVXFEX3JmQXdyYXl5SjNSNEllbFlBMVlyeGthNloyRW5USUlfX3ZDbVYwc1dHdnNFd2JSeXozSzZtdnVGU2lfQWc3ck9IeElsUGhHUzllemdCemc0bHVmN28?oc=5",
-        "source": "WLWT",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace WLWT New Year's Eve celebrations ring in 2027 around the world. See the photos. C…",
-        "pubDate": "Fri, 01 Jan 2027 17:28:00 GMT"
-      },
-      {
-        "title": "US intelligence did not believe there was imminent threat from Cuban drones before Havana airstrike",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ0pva3NZRkkwZU5yV200ejAxdmRrWm91Z1Z1aHl2WjlEUk82VGtNbXI0S3dFMC1sQWJIWEtrbFFJenkzNzUwSzNwZzhRYnk3bmZjQ0Y0UU9feDBGci1yQ21pU2tBWEd5bnVKOHByQzB3NUY0ZlgxS0pIbm0wTnZCdjRONVduajFuN2VqdG5ZNzVOaW8xUEhscUdHVTJHX2RGMUtIdEFYME5nV0xWTURBb3dWWU9OcnFyb2FoeVVyQ1hpaGFSaUJxY2thNzBWbmdy?oc=5",
-        "source": "Sky News",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "US intelligence did not believe there was imminent threat from Cuban drones before Havana airstrike Sky News Russia and China ‘helped develop Cuban drone programme’ The Telegraph C…",
-        "pubDate": "Fri, 01 Jan 2027 17:20:10 GMT"
-      },
-      {
-        "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2MyS2lIMkhmOXVBcmFMTzk3X19WQnBoU2F4SDkwY2t4ajdpSHJEd1pYdFo4SHJTeXlTcWFYNW9DVklsako2WEtGSWN4cUVwUHNVWnpIeTJEMlhqY2llUTBGYXlyMlJfdmMxeUZrMDFGSHNObkxMdEFWeTlYVzFVcFVKVW1yVnNVczlpXzlGOHpyellRUHFBQk5ZaEw?oc=5",
-        "source": "The Guardian",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham The Guardian Bristol City 1-2 West Ham: Mohamadou Kante scores late winner BBC Match Report | Kanté st…",
-        "pubDate": "Fri, 01 Jan 2027 17:12:00 GMT"
-      },
-      {
-        "title": "World Darts Championship: Ross Smith hammers Gary Anderson as Ryan Joyce defeats Alan Soutar to reach semi-finals",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOLVpTTXNMS1J2VWxneGNyYVAxQWtnQVhURjFBLXlLazFUeHgyTmstS3V4RVJBSk0xV255aTN2YnJ5dUVualVyN0dsN3ZhdkRpVW5HSWN2c2xCOUFQT2lhYjdVdEluT0ZFLW1zZFFPMzFrTDZWNjhmNENnMFhsZEx5UjlNbm9xMEFKRWF2anpPRDM0YUs0b1RQWExzU0M1andLSG04cDdKclVYMTNYd1F1VlpjRnA1YjhSOGZVQ1pxNHBDSzVtejdQWTdPcmdQNWZyelZsQWNnLWtuT1pGZkVldFVkWjNsc0dHcmNZNVhqdw?oc=5",
+        "title": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMllpMkJqLTk5d2N3UE1OMXFUN1lsc1d3aXVOb0xtbXBoYjQ0UFpkTHk4SXFBXzF3SjIwVHY3NUxQRVJmU2NJYjdSb3lreFZPSDRpb1AwYU81eWcyUmtHZGpCUTU4X0w0Zk01Mm1haXN2TlFGaUlyaHYtUkpsUnEyVVU2T1ZNYkUtMVNXZjFkUFBOODhlenhIQnp2Tko5Mk5hWS03a3R1OWpJOUhUeVVfUmsxV0VhcnVKd3I2LTVFeHJVUS0wZ0pEeGY4RHJnSWJMMlNqUlBDblFmZVpySmFIRDlHWFJpdnpHY0wxd2ZuME5nWHFtUlJv?oc=5",
         "source": "Sky Sports",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "World Darts Championship: Ross Smith hammers Gary Anderson as Ryan Joyce defeats Alan Soutar to reach semi-finals Sky Sports PDC world darts quarter-finals: Luke Humphries v Andrew…",
-        "pubDate": "Fri, 01 Jan 2027 17:06:07 GMT"
+        "summary": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth Sky Sports Kicking off 2027! How to watch Leeds United vs…",
+        "pubDate": "Fri, 01 Jan 2027 23:33:24 GMT"
       },
       {
-        "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZzBTRWdvZmYwalE1dG45ZlpHQnEwYTI4cFZnZHRrcW9FVjlqUnBGQmFWa0VJVVZmaFI0Z0N5WDBTNTNFbmxLVUpIVVZIOUJVTEZFSVpFMHY0Z29rekhDU2pYOFNSS2dWU01KOXl5RnZmbi1hbTVRcld2VEhwVURxVXZMZlktbTlrMEE5bDk3QWJkWU1NdWQyMEJEWkZ6M1dUUDVqQjRPZzFhYXEzcEVYVEN0MV85eXk5dVd4NXRWbW9QTlJ4VE84ek0zRQ?oc=5",
+        "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5",
+        "source": "AP News",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene AP News Is this the reason Trump chose to strike Cuba now? Vox Cubans tell BBC in…",
+        "pubDate": "Fri, 01 Jan 2027 23:06:00 GMT"
+      },
+      {
+        "title": "Jack Campbell says he has full movement and mobility in all extremities",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaEN5Z0ZVMlVyZTRocnBkcW5uUjQwODNLTUxWWktIUFpXOW9rMXVFcVI3ODlxU083cm5kN3prYWIzUUlWUmhUNnZmVGxLcVB6OXlQb1JaUHg2cFZYUkNKVTBhck5rMG5GbUhaT3RYX1ZXVEFpOVZzajk1SXFtT0dXUzNHZkxOOWdPVC13WkEyYkI5WjJHZDhxVGpxdDJPbTFta05hclZ5Nm9ZMTVFYW5aTWkzR3JfVlE2eGVHWUU4OXNXN0NYaENkNnhvNENjZw?oc=5",
+        "source": "NBC Sports",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Jack Campbell says he has full movement and mobility in all extremities NBC Sports Lions' Jack Campbell gives positive update on health in wake of neck injury ESPN 49ers rule out E…",
+        "pubDate": "Fri, 01 Jan 2027 23:00:14 GMT"
+      },
+      {
+        "title": "Iran state media says explosions reported in Tehran and across country - follow live",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSdnhyVTZIN0hIdDlJZFlQVDdJMHJaOHpXYmlMdUZpeEszQjI0dTFZdWh1SDEwZ3BQQXNKbEs5UGVQcW1kZDk3d0tiVWJyNE0walJyNTd3Mmw?oc=5",
+        "source": "BBC",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "Iran state media says explosions reported in Tehran and across country - follow live BBC Middle East crisis live: multiple explosions reported in multiple Iranian cities, says stat…",
+        "pubDate": "Fri, 01 Jan 2027 22:56:20 GMT"
+      },
+      {
+        "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+        "source": "Reuters",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "US, Israel launch fresh strikes on Iran, Axios reporter says Reuters U.S., Israel Launch New Strikes on Iran WSJ Iranian state media reports explosions in Tehran and other cities a…",
+        "pubDate": "Fri, 01 Jan 2027 22:48:41 GMT"
+      },
+      {
+        "title": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5",
+        "source": "The New York Times",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport The New York Times JetBlue flight lands with front landing gear up at Fort Lauderdale airport CNN JetBlue plane's no…",
+        "pubDate": "Fri, 01 Jan 2027 22:42:43 GMT"
+      },
+      {
+        "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
         "source": "The Guardian",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation The Guardian",
-        "pubDate": "Fri, 01 Jan 2027 17:00:00 GMT"
+        "summary": "China proposes law to curb runaway AI models, raising hope of US safety pact The Guardian China threatens to destroy AI if it goes rogue The Telegraph China calls on AI developers…",
+        "pubDate": "Fri, 01 Jan 2027 22:41:00 GMT"
       },
       {
-        "title": "Google raises Pixel 11 prices to start 2027, up to $350 more",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWR3TlNCRmNWc0VlX21rcldVdzROXzU1V29NaDh5T19fSXAzWnFNMV9fTkhSMGFPOG80c3hfMEg3THV0RDNlT0xSNW83VlhfRmVGcmU0SWozLU52QWpBTGVDWEl1Y3E3T0ViR0V1OFl1N2hMLUItaTJMWkE0bFN3Z29CWWM?oc=5",
-        "source": "9to5Google",
+        "title": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YREhraWRfVHhKaG43bEVFZC1UbVlGT3E5WkpDQjM2UmJGaEZ6dVhjOVRuM20yd0xSTm4ydm5sc1ZWdVhnQlhPYVlGczA0UE8weXZESl9HQnNWalhsdDkxbWJkV1VGd0hfeUQ3dXhCNkZkOFNNMVBfMlRpcFdHSDQ?oc=5",
+        "source": "CBS News",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Google raises Pixel 11 prices to start 2027, up to $350 more 9to5Google Google Adds Massive Price Increases to Pixel 11 Pro Series Droid Life Google raises Pixel 11 prices by up to…",
-        "pubDate": "Fri, 01 Jan 2027 16:49:00 GMT"
+        "summary": "China vows to retaliate after U.S. bans Chinese cars for at least 15 years CBS News Opinion | They’re Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them? The New York Tim…",
+        "pubDate": "Fri, 01 Jan 2027 21:54:00 GMT"
       },
       {
-        "title": "The Traitors 2027 live: BBC series returns with a new group of contestants tonight",
+        "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5",
+        "source": "BBC",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says BBC Missile alerts issued across Ukraine after New Year ceasefire ends Al Jazeera Ukrainians to enter new…",
+        "pubDate": "Fri, 01 Jan 2027 21:47:59 GMT"
+      },
+      {
+        "title": "The Traitors 2027 live: ‘Murder’ in plain sight throws competition into chaos",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNDd3TnJEZzdJV3RZcTF0ZGl0NE5kYU42dW4wb3N5U1FmVHBIM1E2Skd0aHBXZ2p0ZzFlNTRTbXZXb203YndmTHEwNE5FczByVkpyMnhqSXBFTnZwYjRRejZxSjFkVE15SDZ3a1B5bzhoX2E0bVd2X2s3cUdkMlBYc0Rkb2U5aVFid3ptLXQ2MUU4aWtybTNyY1lxZkR4N05ReEFaeldyWHg5RklU?oc=5",
         "source": "The Independent",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "The Traitors 2027 live: BBC series returns with a new group of contestants tonight The Independent Poker player, pilot and part-time wrestler among new Traitors contestants BBC New…",
-        "pubDate": "Fri, 01 Jan 2027 16:46:00 GMT"
+        "summary": "The Traitors 2027 live: ‘Murder’ in plain sight throws competition into chaos The Independent The Traitors review – the nation’s favourite bloodsport is back ... and someone’s drop…",
+        "pubDate": "Fri, 01 Jan 2027 21:30:00 GMT"
       },
       {
-        "title": "Tornado hits Altadena in Los Angeles as storm upends New Year celebrations",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xU3MwNFBNLXZVSU9mMG4tNWNHRm9PV3k4bHFOcHdvb2c5dVM5aUV2Z0RteUpMYks0a3VFVVRwdkp1X1l5SXJUV3loc0hxYS1mUmRKeXM1SThCMms?oc=5",
-        "source": "BBC",
+        "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenA2ZWFpbl9CdGVVMmwtRThvWHFvamxySTB1aExOZVBqVXFvakx3Rk1fN2dNaHVIM21pMzlDanZjNWhhM3MzdFlFU0s4MFZQeUVkc1RDdEEtbUMwaTV1Vm1CNmtfZ21BamxQcjRJSXVvRU44Q1U1OElYVmN1ZEFMSWZUUklZU3lSX0hGYg?oc=5",
+        "source": "AP News",
         "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Tornado hits Altadena in Los Angeles as storm upends New Year celebrations BBC Extreme storms slam into Southern California Los Angeles Times California tornado sends a man tumblin…",
-        "pubDate": "Fri, 01 Jan 2027 16:37:30 GMT"
+        "summary": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack AP News Read what intelligence agencies told Congress about Cuba after U.S. stri…",
+        "pubDate": "Fri, 01 Jan 2027 21:24:00 GMT"
       },
       {
-        "title": "The Most Anticipated Films of 2027",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tSU93RnlTUnQ5aGNHbnFid1BscEJLc1ZtSUxScWNCZ2t0UUhyaTdPT1Izc1d5ZVVWbTBpTC1EeExDc3U0MHEzdExPLUliNzRSRTM0VHBiMHAxRkVIcnFlQnluTnJGYTZ6aUpUOFpQc3o?oc=5",
-        "source": "Variety",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "The Most Anticipated Films of 2027 Variety Star Wars: Starfighter to Frozen 3: 16 of the most exciting films coming up in 2027 BBC 'Narnia' to 'Spaceballs,' here are 32 movies to w…",
-        "pubDate": "Fri, 01 Jan 2027 16:15:00 GMT"
+        "title": "World Darts Championship LIVE: Quarterfinal updates, scores as Humphries, Littler eye last four",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR2FkWWRIbWFTZl9vSERyUGpxMHN1dnBfZTJnUGNyRTFoR19LQVlaV05hcjZvUjdtLVdlUlQtMkFsUUNyenQtd1dCdU1DNVpuSVhZM2JmNEpkUnMwelI1MC1oV0NFZERwLUwtNUIzaEE1V1JNV2lIVGlaMEh2c0FNYzhBWjV6ZVU1LUtPdjNaLUpGN3Z2Z18yTGREUkg0WmwwQXVKWmw5YnFMOU1CZHkxZUZ3SFFyR2xPcnZB?oc=5",
+        "source": "ESPN",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "World Darts Championship LIVE: Quarterfinal updates, scores as Humphries, Littler eye last four ESPN World Darts Championship: Luke Littler books Luke Humphries semi-final after be…",
+        "pubDate": "Fri, 01 Jan 2027 21:13:32 GMT"
       },
       {
-        "title": "Teenager in court charged with murder of boy, 17, found stabbed in London",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWEhvSXdxVGp5LVJxZWR6RVE1T2JTYmtIVHIwTkM0TnJ4M0s3eVh3eUtXQXV5aWtlQlJfZWlOOF96VWUwMDNJX0xmeHF2dWQwZlB1VVMwbU8yTWRFdFpOcUk4a0ZBMi1qM1hOZU5DcFR2VWUxYXN5YjU3Y2JPcnAzQjlQdjJ0b2l5NVQtOVMwZ2JxZmFZRk1YSQ?oc=5",
+        "title": "UK staff in Iran temporarily withdrawn, Foreign Office says",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFZQX1Uycms4MFRrVkRZUHk5UXNfMVRhZ1pFWjNneXJ3VzBkbTNVd3Q5cU1wNWpDNkFHR3BPeTd5SVVCalA5Wm1nMkxwdDB1em41dkRlQzdNNUNTVU1zSUJ2WU1sVG5xS1FqcUNZSFk3Tmp5OWFYZ2lielUwREdKWHI3MEV1dTBFbERYZGVOZmxrdTdlYUJHMHNB?oc=5",
         "source": "Sky News",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Teenager in court charged with murder of boy, 17, found stabbed in London Sky NewsSee more headlines and perspectives on Google News",
-        "pubDate": "Fri, 01 Jan 2027 16:09:13 GMT"
+        "summary": "UK staff in Iran temporarily withdrawn, Foreign Office says Sky News Staff temporarily pulled out of UK embassy in Iran, says Foreign Office BBC Trump reportedly meets with aides t…",
+        "pubDate": "Fri, 01 Jan 2027 21:10:46 GMT"
       },
       {
-        "title": "Hakeem Jeffries calls for pause of advanced AI models",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVdOUThKTmJPZDMxMlQwNVpkSFNKNTlRemZYd0Z3N0RmYjdvLVUwU3dSZ3NxZUN5TWR2QWN6Wkd1T2toVFNBLUZBNFFJYS1rMUpLeEhxVmZ0RTdhTWMxbWJmMWdBUDRKRFZNTU54ZHBhbEJWU2JNVHlGVFZfLVAxN2xFN0s?oc=5",
-        "source": "Financial Times",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Hakeem Jeffries calls for pause of advanced AI models Financial Times Top Democrat Jeffries Calls for AI Development Pause, Report Says Bloomberg.com Jeffries wants an AI pause for…",
-        "pubDate": "Fri, 01 Jan 2027 15:45:08 GMT"
-      },
-      {
-        "title": "Carney hits back after Trump reignites trade war",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkYyYjdRX1gwQlZ1RlpoTUhPUUZhdTB0NTM2VDBmMGZDMTN4UDZuSTdvbk9FbGhDbjVXVnBfeGI5OTYxb3hRX2JUdDYwaThJbjdNM00wX3NtU091Q2tIWHpnLVYwaHNFLTZsc0F1M1oxLWtGMUFETWZ1WGg4WXBBcXdkVTRCWnNicXVtRUtCVmR2aUlPSXpYVnV4UUEyZXRGSHJVa2xPdHo?oc=5",
-        "source": "The Telegraph",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Carney hits back after Trump reignites trade war The Telegraph Trump raises US auto tariffs on Canada in trade war escalation BBC Trump’s Higher Auto Tariffs Create New Trade Dilem…",
-        "pubDate": "Fri, 01 Jan 2027 15:34:00 GMT"
-      },
-      {
-        "title": "California Supreme Court denies Gov. Newsom's request for death row commutations",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1dQUXpBajZlR0JGRWVmMHFDTmd1UF9VcHhQaWk5UF9YTW9QQ3hscU1sRF9TZFNGa1RNamtEc3hJQ1pLZk11alhUQXk2cHpfMFJTRWg5VnAxQUppQmMxcExwdjdGeTh3b0VRSERRRGxHWTN1aEVDc3lBODFEV2pJd0FheTZmTERsUmYwM3lJblpSRjdRUjF3b1VsYUVlS3JJ?oc=5",
-        "source": "KCRA",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "California Supreme Court denies Gov. Newsom's request for death row commutations KCRA California Supreme Court rejects Newsom commutation push Politico Newsom to commute 167 death…",
-        "pubDate": "Fri, 01 Jan 2027 15:34:00 GMT"
-      },
-      {
-        "title": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbEdjSG50bWRTcHhYU2VOb1dOZHJvYkZPbHdxTElER3dkLXRTYzMxQjZYajhJOGpfOEhyR2pzeTRtbE12TjZhSllDdEpzM1pzWDNCdC1FNlRGT296T1h2dEZDd1JTSlpLRzlUUkJPN2h5NU4tenJLLW9UcVA5QjNSV3NuR2NlLUlONTYzcXdqVkVOSDVrMzJOT2pCTDdOaDdfRjgydkVYeVRYMnVVbXBCNGRyVQ?oc=5",
+        "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmxVNlR1Ykl6cFZOZWtESXFOdjVRT25SOS1aQ0RuSlZqYjk4RUE5XzEtcm12bk1OR2p5Z0dLUGR4emZrYi1MUDY3SjdYSjFKOE03Vmt6NDU1MGNyWWFnVU5wWkplTFQ3MjEtbF9jQ2tsWVZINHpjQVpTd0RuRkYzdkRn?oc=5",
         "source": "The Guardian",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night The Guardian 7 Night Sky Events to See in January, From a Spectacular Meteor Shower to a Planetary Trio Nationa…",
-        "pubDate": "Fri, 01 Jan 2027 15:28:00 GMT"
+        "summary": "A tour of the Cuban military base attacked by Trump suggests US had little to fear The Guardian Miami’s Cuban exiles fear another disappointment after Trump air strikes Financial T…",
+        "pubDate": "Fri, 01 Jan 2027 21:08:00 GMT"
       },
       {
-        "title": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanNNWW81WElEZGsxZXBlNF85a0VFNHpOMl81NkU3Nkc3dENwX241ZmtPbEl5dUNSQVh6UXFsYWRRZ1JTQy1qTHg5aGFTMGpYcDJDLS10ZFdHUDdaM0o3cjRQNjNWYnA1WWVSTmxKNEdiMFFjZEs3ZkI2VVBaNGpTWWZKODJKQTNKSlNSQXN1S2xFcVBnZVF0STZnME9BX3FBX0JOYU9FTXRRUQ?oc=5",
+        "title": "Truck explosion in New York City injures eight people",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxY294dmdYZlRjaEhLb0ppdXFOSFdCVEYzVmEydWR4TWV5SmdkaUFiZ2h2Sm8zRmRmVEF5SVpRcGVpQVNYUExUNDlESmk1dWRYZjR4ZExidEZidzg?oc=5",
+        "source": "BBC",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Truck explosion in New York City injures eight people BBC Box Truck Explodes in Lower Manhattan, Injuring 8 The New York Times 8 Injured After Truck Explodes in N.Y.C. on New Year’…",
+        "pubDate": "Fri, 01 Jan 2027 20:38:39 GMT"
+      },
+      {
+        "title": "Student, 19, thought he had 'freshers flu' but then came a 'cruel twist of fate'",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUhmUlQyUTRMZ2Q0VUJKV2hvZTR0aVBxU0ZyWUhteGJsZU9FN3lNdXR6aFQyQ0dVS2JCdUFvLVpwMzZNT3F3dEx6Mzk2WXVtWlhNR1d5Wm9qVjJDellYYTJyaEx0a18yWDFBZWdsXzJHWm90R0E3SXFKWnQ1X0UzY2cySDk5MzZReGfSAY8BQVVfeXFMUE1jY3VMX3BLMGI4REozVmk5Y01WNUNMQThBbHdUcVJDLU5SVTB3a08zZHRMX2tWLVJJSHRJb2dCbkQtYlVRZFF0bGdHQWVWWUtpaDI4LTYyN2dXWEJnR0hULVpYMVVONDRuSFNjYkVUVXZQODdRRXVzM1BKX29INm40Mkd0OUIxWWJsVkxDeHM?oc=5",
+        "source": "The Mirror",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "Student, 19, thought he had 'freshers flu' but then came a 'cruel twist of fate' The Mirror",
+        "pubDate": "Fri, 01 Jan 2027 20:17:00 GMT"
+      },
+      {
+        "title": "Lifetime ban on cigarette sales officially takes hold in nationwide crackdown",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTW5uNWdiNkluUzhnbkF6VVFPZE9LbnJ1RURFWUdPOFpOODE2a2szX25VcnpfZW5zUENCWlFERHhHa1ZBRmtYNVZfY1l2ZUxjdTBLRzVaXzRMOGtIS3ZOM3RwTnlJakJEOWxFS3dJU0E1TFBPSHB5S0ktU21mNno2T2VrTkdVdVA2MjlHS2ZlODZaWXEtTzEzZ1hBS0tmWlBvUVZ6cdIBqgFBVV95cUxPZnBCaDdXVExhdXFkUVRVLTdXV3ZnOEp3VVVhdnJyWjZzOExJUXo0cGM0WVFQWDdBbVFjZllRbk1lamZYeXNJMDQwV2xfeXNRY3JXVlkyak5zaTJ2WExBelkwS0I1azhWVmg0Ti1tSEdPcUlzRl9UNl9lajhPNmxUU0NIUGFWU2Z0R2JGN3Z1NldhY09OQmZqN2wydjNvTllzcGFCaXRPYUluQQ?oc=5",
+        "source": "Fox News",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Lifetime ban on cigarette sales officially takes hold in nationwide crackdown Fox News Turning 18 in the UK this year? You’ll never be able to buy cigarettes CNN Britain's new ciga…",
+        "pubDate": "Fri, 01 Jan 2027 20:14:58 GMT"
+      },
+      {
+        "title": "Joe Wicks: Get strong in six weeks — my guide",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPemUxWkZGRkNRRkExSWFlZFE2T3c3N3Z4Rm1Kb2VkWW9fLXBkTGNQSTF4MGQ1ZVhfcm5fb1BHNXFiRG05OUxOVnBpVlVkS1ZXaGEzWDNYY2tTLTZFcnB2S0ZPRG1QTnlsM0ZreU55QnRnZ01ZWDJNM0daSGowaWdlT0RFQ3ZlYVBaMDhjNzI5Z2NzdGNrV3ZFdVBZd1RpaWpQYVFEUkhvd3NsamN2WUl5cA?oc=5",
+        "source": "The Times",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "Joe Wicks: Get strong in six weeks — my guide The Times",
+        "pubDate": "Fri, 01 Jan 2027 20:00:00 GMT"
+      },
+      {
+        "title": "Arsonist behind Starmer attack living freely in Hungary",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2JlbldWTnJGUEN5UjBYdURlNzd1bHlYMkVTRlpNQmN3Rm1ZbWNPcGpiNGw5dUhaN0U5c3JxMkVCdUdDV0pqRERxVVRoZXZFYTVhejJRZ3RJZDA4QkJ2YzNaelU2Z1pSdEtGbTJVcUw2OF9ZaENqQ1Y1eHpUUm5GOFA3MWlNbDdDc1BnUjhPNzFNN255anJxd29pZzNuMEhjT2hHcnRqVzctaHZF?oc=5",
+        "source": "The Times",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "Arsonist behind Starmer attack living freely in Hungary The Times",
+        "pubDate": "Fri, 01 Jan 2027 19:40:00 GMT"
+      },
+      {
+        "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+        "source": "Reuters",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site Reuters Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them The New York Times Aval…",
+        "pubDate": "Fri, 01 Jan 2027 19:32:25 GMT"
+      },
+      {
+        "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkRsSUxoTkd6X2dtOHhOYndMM21lTEZnYUJBd2tNaDdCUEFmLV8tNENOYUNfNlFCUkM2ZUxoSDJ0NGJFNncycXMzaVFTMUVoU0l4YzdwNnNJZ0daMk9UMWhlcXRzV1MxN1ZVNFlVSFE5RmJtaHo1eS1OX183MDZ2cWkwcTZLWGg1RmY4TGI1LTkzYlRwalZPUjFibFBQOUdPakFuelNR?oc=5",
+        "source": "CNN",
+        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
+        "summary": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor CNN Sentence Commuted for Inmate From ‘Making a Murderer’ Series The New York Times E…",
+        "pubDate": "Fri, 01 Jan 2027 19:20:54 GMT"
+      },
+      {
+        "title": "Man Utd confirm striker deal as January transfer decision made",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjVNSUtlaFFmZm1tdS1yYXFNQzdFU2NGV3luN3JuajlUR0VTb0QxOUJHSlhfTll2VVJ3REZvYlc5dHZHZndGZ3IwUkNFWTg0QTN4eS1lYmp5NXpGNjBhUk9rNG1Ha0lZMlNvZmpVU0VvQWdEd3M4N1dSNy1FVjFDRDFCbUdoWWdfaG5iZlpkY3RVVXAy?oc=5",
+        "source": "London Evening Standard",
+        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
+        "summary": "Man Utd confirm striker deal as January transfer decision made London Evening Standard Obi recalled from loan spell Manchester United Man Utd transfer news LIVE: Striker RECALLED f…",
+        "pubDate": "Fri, 01 Jan 2027 19:14:12 GMT"
+      },
+      {
+        "title": "Trump kicks off new year with odd ‘rock and roll’ message — and cautioning to Congress",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdm0xR282Zlk1alFHWDUxMkVJWGVaTWI2UDJvclpSRERrNTRjVWloY2J1Y0ZpNDEwcHpETERiMEhnbjd1TGxYSmlwdjNqaEEtNlJYc1dBbkpLclAtX3p4WjdWMEVNV29YX0VFMnFaQk9JVy1ZWHlIZmlVeDBaaWNrNXNQODVFb2k3ZnZubWU0UDNQbTJlcV84WmE0TjRfZElDVTFMZk1MY1pxT01ESi1QZTR3?oc=5",
         "source": "The Independent",
-        "sourceUrl": "https://news.google.com/?hl=en-US&gl=US&ceid=US:en",
-        "summary": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term The Independent Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘…",
-        "pubDate": "Fri, 01 Jan 2027 15:27:00 GMT"
-      },
-      {
-        "title": "Dave Meltzer Speculates On Immediate Future Of The AEW World Championship",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbENwV2VEcS1zSy05X2o1c0wyT0dsYVNFNzNIYVhsWi1PdWNPS2kzS2hNbmd5dEJBS2JIREphd3VUVjl2X2diVVdFdDBRVzA2eVA1Y3R1NXFEOFpNRk9tNG5XUFFhTV9GS2doZ25Td2FuTGIzWUp3a3h4cURXaEtDMXRaZ0h5QWd6alYxLXI2MFBBRWoxazM3MnYzbkdtd3FpYlNv?oc=5",
-        "source": "Wrestling Inc.",
         "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Dave Meltzer Speculates On Immediate Future Of The AEW World Championship Wrestling Inc. 5 WWE and AEW Stars Poised for a Breakout in 2027 Bleacher Report 13 Bold Wrestling Predict…",
-        "pubDate": "Fri, 01 Jan 2027 15:23:38 GMT"
-      },
-      {
-        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa212VE1DOU1YZ2pqMkhoNFgyeGhmb1gzdjd3S2VMMzhWejd6eVZ5NnZYcl9raXRtQUJBX1RtQzV6eGFtb2hDLXRQWFpSMGVZbWR4YmFkUnRnVDJIMWVzazh6RWZWX3R0ODNLMTZwUWtJVWFEc1lrbWNiaFBuM3BoU19BaGY3VlBsWDd3OTF5d0lMQkhtbllyTWdUOEtRVmc3Qi15MHpzYVpkZFBO?oc=5",
-        "source": "The Guardian",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man The Guardian Nigel Farage married in secret New Year’s wedding The Telegraph Nigel Farage ma…",
-        "pubDate": "Fri, 01 Jan 2027 15:21:00 GMT"
-      },
-      {
-        "title": "Hollywoodbets New Welcome Bonus Mares' Handicap Hurdle - Windsor Results",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVVBQk5nV3JLajU5cmo0TjVyN3QwNGxsbWhSSndoRG1yN2FOdnhaVzl2Z3VnNFowYUtDUGZVMnNHdllIME9LY2FIajhScHlEQTdYTGNmbHFMdDUyZXdpLVJDOG16ODQtUnZ0NXdveW50NTgzX3JBZ0VGTkVoRFV5aS00c1RKMW42RnRxMHY2TmIzV0VKNDZrLWJzLXpTM0lVXzlOcjFPMmd6ZllHVDBCYld1S1Vza3pINm9qTnNiX2Y?oc=5",
-        "source": "Sporting Life",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "Hollywoodbets New Welcome Bonus Mares' Handicap Hurdle - Windsor Results Sporting Life",
-        "pubDate": "Fri, 01 Jan 2027 15:20:40 GMT"
-      },
-      {
-        "title": "China threatens to destroy AI if it goes rogue",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORTFwa2lBTlhzUV8yR3ZMTUhiWmI1UjAwV1JDY1JtVEpvRWdDMV9yQlNBRnk2MmJsYmJMckFESnpNa3Blal83Y1VYOFZfM29VcW5wQ2pqclc0R0JTTkM2VVBia3oyN3N2bG5kcTQ2aVRJX1VMazJQX2NHNjNQdE44NEtVcjZnMEg2U0xURzJRRTFQMmJsWkM5Z0lnMA?oc=5",
-        "source": "The Telegraph",
-        "sourceUrl": "https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en",
-        "summary": "China threatens to destroy AI if it goes rogue The Telegraph China proposes law to curb runaway AI models, raising hope of US safety pact The Guardian China calls on AI developers…",
-        "pubDate": "Fri, 01 Jan 2027 15:20:00 GMT"
+        "summary": "Trump kicks off new year with odd ‘rock and roll’ message — and cautioning to Congress The Independent Trump: ‘Records will be broken’ in 2027 if Democrats, GOP unify The Hill Trum…",
+        "pubDate": "Fri, 01 Jan 2027 19:11:00 GMT"
       }
     ],
     "🇷🇴 Romania": [
       {
-        "title": "Cum va arăta lumea în 2027, în viziunea Financial Times. Trump nu va fi destituit, Le Pen câștigă în...",
+        "title": "Ce se scumpește de la 1 ianuarie 2027. Facturi și taxe mai mari pentru români. Alte majorări sunt programate din primăvară",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdi1UOUhmLVFOVzAxRmpjem9qSnJBVDhXa004eW1YbXdGNUkxUjM2N2dFVWgxbGxTdmpQYjNGNDlyNHVuTXhVTE12d0x5TnBVRXlDRTRpTnlKeHJORUtRSFZXZWwzdDdBY0JRMjYydXFvMU5idkdYNEVrU3J1SlJqSHRpckl5OFZfOF9XNmlBUTA4UWlRdWh5Qk5mbGZnYmVBdmZjTWtwZzZldU5ISEJ4VXgweldJSS1iZDBtaHJncmZsOVQ3Tzc2blRQNFptREM3V0Y0cmdjTXlPcFNoUDV1R2FR?oc=5",
+        "source": "G4Media",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Ce se scumpește de la 1 ianuarie 2027. Facturi și taxe mai mari pentru români. Alte majorări sunt programate din primăvară G4Media Facturile la energie electrică cresc astăzi, 1 ia…",
+        "pubDate": "Sat, 02 Jan 2027 00:05:32 GMT"
+      },
+      {
+        "title": "Tăriceanu cere un nou proiect de țară. Ce rol îi atribuie lui Nicușor Dan: „Nu putem merge după cum bate...",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaUlxVmhWd0xXeVMzTTB2TDFDNGRRYk05NUpDM0N6MGZtZTg4NmdRR0hSdlJaSnAwMlZLSXFoVmpnU3RBWjB5Z2lENHBXVEVNZmduSmJCMzU2OUlCdGVhWjFxYkxBQ1pUVHNmSklsMThWZElSVHlURXFQdkp2ZEpRRnBnZTJUeTdsUlhZRzhDYkRtQ1dlSUpMOGswVzhFdC1jMTlYX0VPcC1SVGFkSjEycHRtZC1fbjRmRUl3eTY4c0txcTF3aWJ5LTBheGxpSTFNbjF4SFZLRDRLSGVNaWFRSklaaDJtVG9DRWRFdXpOd0QtZGtIWHhNNdIBgwJBVV95cUxOcnBNWS1fWTJxd1YzeF9HSW1VaS1zT2plTDFlUHpaZWo2d2pWdGNoeUo5SndrVDBmTVlKMjFXN2pYMHN2dm45LWtrU1JoMjgzd3cxMG1IZWdVY1djLUx2RGpZSmpIZmxTTjYyNGs5Qkx3em4wdVVqcVFZOVBlRXFvNmxtbXVQc2RiZHJrWW5KZU1ZTll4MnZqdjF5dUlUemp1LXhwZWhfOTItUGw5MUNibDFsWmZiVXlTLThJREhQVW5kSVh5T3UzaEV6d2hsbXNwSUhtVnAxTXpxcC1mUUhoam1qMzZ5UTFhY1EwWHY0VEhMTkQ3QlhLcEpFU0lEWEdoYXFr?oc=5",
+        "source": "Digi24",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Tăriceanu cere un nou proiect de țară. Ce rol îi atribuie lui Nicușor Dan: „Nu putem merge după cum bate... Digi24 Dominic Fritz, la Nădlac: Aici am intrat pentru prima dată în Rom…",
+        "pubDate": "Fri, 01 Jan 2027 22:14:41 GMT"
+      },
+      {
+        "title": "A murit Louie Pérez, unul dintre fondatorii grupului Los Lobos, celebru pentru hitul „La Bamba”",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUEJjTUNJc0xQcFZUallBd0hodGQ4dzRUdkhtRGhoM0dBUjFOWjhTNURtYzJNUk5DMUp6QUV6d3NmUGQ1T2xtWUxyU3BwQ3lKd0FJQUNWeEpKenB4Vk5ENnBrXy1nVjBCU3phU1RVMUZPTThjTnJnT0I0MVJlUWVQamxYQXItTHJTOXBJM2xqQlpNT0phcUtYT1A2b0hNUWIwUExYN0VrNnVOejF6UWtnM1pPY09jUUF1akE?oc=5",
+        "source": "HotNews.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "A murit Louie Pérez, unul dintre fondatorii grupului Los Lobos, celebru pentru hitul „La Bamba” HotNews.ro Louie Perez, cofondatorul grupului Los Lobos, autorul hitului 'La Bamba',…",
+        "pubDate": "Fri, 01 Jan 2027 20:47:20 GMT"
+      },
+      {
+        "title": "Marea Britanie și-a retras temporar personalul diplomatic din Iran, pe fondul tensiunilor de securitate",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc3JoWW1abnBJbFZ0OVZleFlvTmRzVm9KVVI3ZWxMblA4YWVIWC1WNlRhWXpvS3lXUFBnM0JERjVnNEd4bkxraHBJTThoY1JRRUhkTl80MmMyc1ByTVlRUEI4eF9pWDc1WElTbmEtZFEzR3MzTUNWbnZXTmRNTS1EaGQ4ajVfU29OanU4cENtOWx6Sm02YWtFd1Rmc2xhSHc2NDE0UEdtUkJzNFJ1LXIwbE94N1RvdTJfVDJLc0NpUWc4MWxIUHhVWQ?oc=5",
+        "source": "HotNews.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Marea Britanie și-a retras temporar personalul diplomatic din Iran, pe fondul tensiunilor de securitate HotNews.ro Iranul se declară 'pregătit' pentru orice eventuală reluare a răz…",
+        "pubDate": "Fri, 01 Jan 2027 19:55:13 GMT"
+      },
+      {
+        "title": "China pregătește o lege împotriva riscurilor extreme ale inteligenței artificiale. Sistemele ar putea fi...",
+        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPM1Z6Sk1sUW5mNVpZTV81M3psaVFTS2RtUmhkX04zbGMxNC10Wmp5aDVJcmIxRml0akFCQ2U3RHU3QnhNeUhqcTFkOHo5SGN0UUw5eXFJXzNOZDFzTUFGaXZuR2ZZanZFMjBqcXhRb3pfZm1keFRpQlVlemd2cTJBdkZPT1NNSXdGUWs1TUJCRFg2Q1BEeHk0SUdwMWNlTmxWbHptOGJLc3c0NV93QUU0N05wckhiZi1DVlhqU1N3YklKNGg3dW5UODRQMU9QVGR6ZVVrd2FGY1JrSFJwOFZWWEtNRWowYlRKY1FwR09QLTdQWmx0emVvclljdWRWVW5xSnBVN1FrQS1FdUtxQlo4OdIBmwJBVV95cUxNajluUzZnMDJSNG42Zl80Y2lFTFA0Y0pFdHlQSjhBdmJORGphM0duOVlhaXhVVUVaWTZnQWx2X3pTTHpNci15cU5INFB2WFVUQ2ZLcVM4QXVPUDEtQmZ2MVk1ZW5XX2N5cW9XTy1IYk5kNHAweFZOZERwS1RtR2p5SHFTQ1V4bHFSekNiSTliYW9BRjVtVWpodGZTYS1OekNlcDJBZkhaMXF3bXZwRTUyUnJuRDZwdklLR3FiNEQ0Ym90Y1hLSENaMUtabFpiRG03WGhaV3JUQ3d4ZnNtNFZwZUdRUDdBMWQ3YXpXSTBGZG9wcFk3SG02akNVeU5fd2M2Sk9BYlppTUl1b1RjOW8zNXNtVmJCWXYwLWV3?oc=5",
+        "source": "Digi24",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "China pregătește o lege împotriva riscurilor extreme ale inteligenței artificiale. Sistemele ar putea fi... Digi24 China: Un draft de lege privind menținerea Inteligenței Artificia…",
+        "pubDate": "Fri, 01 Jan 2027 19:37:55 GMT"
+      },
+      {
+        "title": "Cuba a chemat presa străină la complexul militar bombardat de SUA: „Dronele construite aici erau strict defensive”",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSUZtWXdvZVRrVGNGMjNWTDQxbVVfODhWdGc0Z191eVZyUE9rN1ZQTTZKMGVrSERjQXJBcXhFYTkyOFJycVVBV3dEUWZIZzE0ZTJqdHpUVkVMSFJOZWxIaHUtZ3pMQWk1ajdlU3Y5ZUVEbEF1NTd1dW1HNGtJd0QzT2pYN0g5azZzN1d4QXNFTVotbVcxSzFwcUV1N2l0Q0NnaUJmX1NuSWVhWWNtQ1hqX3djYjI5Q25MY0ozWnpKSXlpR2V0SXR5UlFFeFhOdU9UcGxkVg?oc=5",
+        "source": "HotNews.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Cuba a chemat presa străină la complexul militar bombardat de SUA: „Dronele construite aici erau strict defensive” HotNews.ro UPDATE Cuba recunoaște că fabrica drone în complexul b…",
+        "pubDate": "Fri, 01 Jan 2027 19:27:19 GMT"
+      },
+      {
+        "title": "Previziunile lui Neti Sandu pentru 2027. Zodiile care au parte de bani, iubire și noi oportunități în noul an",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbFVIVWU1VGxKRjg5OVRudXhiUHlRd1VEUFVKRUp5b2otQXM0WHZJUlM2TzlyU2RubTEtS002V2tpNlhjQ2xURHRlVTFTV1h6SVdsdnplSzFXSU4wcWQ2QjlyLUx0bEFybGZYTTkzcl81ZFoxS3dnckxDQ25kd2lQU2o2NjNCTFM4WGFEQW5ieHNZMmJ5QlhBdUowX2F1eVVQV2RsRFlNRWdqVmJHeDF0elUtSlNfcVZaeVE5TWQ1VW5jMVVnbjh0TnRHNU1WWXhmZGVCU1hrOERnblU?oc=5",
+        "source": "Stirile ProTV",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Previziunile lui Neti Sandu pentru 2027. Zodiile care au parte de bani, iubire și noi oportunități în noul an Stirile ProTV Horoscopul zilei de 1 ianuarie TVR.RO Horoscop anul 2027…",
+        "pubDate": "Fri, 01 Jan 2027 18:21:30 GMT"
+      },
+      {
+        "title": "Cum va arăta lumea în 2027. Previziunile Financial Times: Trump rămâne la putere, Le Pen câștigă în...",
         "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWGphWnhJdTVqamhFYVgtN0xUdmVPX2ppTldhUm9nNXB6UXhUY1lhUGJkMFh0dDZ3RXF0ajBpMU5yVWZwNEpwNnhiSWxqMTlTMG81WWRNaGFNdUc2aGpkS3c0SUZmQ2xvanNqUzNNWEs2ampERE5BdFZEOHhpRmtNSTVCYXB4WG1kbnBxZnZjMklCV3dtYWVTZllGUlNxVzZXWE54Wk5pbmN0LUMtaE1fSUFZbzRYeVF0aFM5VW40R0R3TXBkUGdSVm5GYjk1clV4YUdTOHRqOWtOSjlidGxoWDhSVHJlaFlWaDJERnFGUEp0eTBTcm9JMTZrekhDODByR0VkVm4wWQ?oc=5",
         "source": "Digi24",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Cum va arăta lumea în 2027, în viziunea Financial Times. Trump nu va fi destituit, Le Pen câștigă în... Digi24 Putin va escalada războiul, Le Pen va câștiga Franța, AI va ajunge în…",
+        "summary": "Cum va arăta lumea în 2027. Previziunile Financial Times: Trump rămâne la putere, Le Pen câștigă în... Digi24 Ce poate zgudui economia mondială în 2027. Cele trei mari amenințări c…",
         "pubDate": "Fri, 01 Jan 2027 18:15:01 GMT"
       },
       {
-        "title": "Ce mai poți face la 50 de ani dacă nu ai pus niciun ban deoparte pentru bătrânețe. Avantajul de a începe să economisești la vârsta de 30 de ani",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTY5REJNcUNWZnljTTJNbUt6Yks2MzZEYmxwMElMZXkzYk5acUtWWlRxcm9MN1lsTzE3Uno2aGdtOUFpTV84UWYtbG5tRW5Pb3BNcmpqc2xsd0JKQmVWRmRKaXZpQTFmYS1YQTBrd2ZDSmtFemRILUNJX1JlNWI2QlZfZURKR1FncTdPNHRhMA?oc=5",
-        "source": "Adevarul.ro",
+        "title": "La doar șase luni de la deschidere, magazinul din București al unui cunoscut om de afaceri s-a închis chiar de pe 1 ianuarie",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNckRYYV9zT2xSb0Q3SndTYU10NlQ2QjJ1V3c0ZnFsWGF6NmNISU0wbXd1RzZEX0NJVGo5QUZSb0U2Z2hSSXdRYVQ2NnFqR25aMDV1VTVhWlI4VGF2WVpCZmNjUkE0dGNlR0trRThPbC11c29ZaDJZbmR1VzkyM2J1dnVXTFAxNm9uUVE4djVxMzZyb1FEellPSUlyTWExQTJOaFd5X0dxUktUOUVhZnZRckVNSjI3YW8xelV1M0kzXzNlRzVuM3pBLWpIRDQydw?oc=5",
+        "source": "HotNews.ro",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Ce mai poți face la 50 de ani dacă nu ai pus niciun ban deoparte pentru bătrânețe. Avantajul de a începe să economisești la vârsta de 30 de ani Adevarul.ro",
-        "pubDate": "Fri, 01 Jan 2027 17:10:00 GMT"
+        "summary": "La doar șase luni de la deschidere, magazinul din București al unui cunoscut om de afaceri s-a închis chiar de pe 1 ianuarie HotNews.ro Magazinul DOR de pe Șoseaua Nicolae Titulesc…",
+        "pubDate": "Fri, 01 Jan 2027 18:14:39 GMT"
+      },
+      {
+        "title": "Un psiholog român a rezistat doar 10 minute în biserică de Anul Nou: „Niciunui paroh nu-i pasă”",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iWW1FT3V4aE00Q195TkZ2ODF5cFFCVU80Q2h4TDVvS1VjMVFDeWVGWjIyS09CVWhKZ2lDMUtYbnM3Y3VRaGdHY3czei1TTDl3eDNlaVROOVpLUnR4bUw5bWtXZXhjejVtcmNMMXlvQnBXb3BlMFZIc2Nkd9IBgwFBVV95cUxQdUIzeUVNUkQ4RXlscjlTaWVZUUNrSVJLOVdiTWJkNFg3Sy1ISjRGX05wRTFTeDdwU29PcEt5UDJNa0ZiM2FtclZnSFo3TUkwOHhQaHljbnNFUjZqU3lza0xyWFBWZDl1UHhuN3p2Q3NhWkhnbW4yeUt1S0FSWHhzMEJsWQ?oc=5",
+        "source": "Ziare.com",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Un psiholog român a rezistat doar 10 minute în biserică de Anul Nou: „Niciunui paroh nu-i pasă” Ziare.com",
+        "pubDate": "Fri, 01 Jan 2027 17:44:38 GMT"
       },
       {
         "title": "MAI prezintă bilanțul persoanelor rănite de Revelion din cauza artificiilor. Accidente auto mai puține...",
@@ -630,47 +694,7 @@
         "source": "Digi24",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
         "summary": "MAI prezintă bilanțul persoanelor rănite de Revelion din cauza artificiilor. Accidente auto mai puține... Digi24 Bilanț de Revelion întocmit de MAI. Zeci de persoane au ajuns la sp…",
-        "pubDate": "Fri, 01 Jan 2027 16:30:22 GMT"
-      },
-      {
-        "title": "Cum au schimbat fondurile europene harta infrastructurii în România și ce lipsește încă, după 20 de ani în UE",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZEtCbGlUekhzMDhiOC1SWGlTSHIyM3p2bXl4eUJxSzN5SHRkeHVqcFV3VjlVN2xMU0ZwdjJtY210eEdfV1dsNnBfa1NlS0FQSTBYOGJ0VURQbnpYQ3FoTFBYVkFwYmpfbTZVVWIzSlpSbjJ1bzg4U05BQ1BWcnpGOFZvNDRhVHN6WURaN3BoWVYzSU9mOVFvXzhaUzFlMzdTTHYwZWkyZGsyeWs2b2F4UjRCNkpkckdoVWlHSWVSSFlIa1JybnVDSmw4Qms2QUdsbEdZU1lHNUMxNGRkSzhFYThSeDNFQVUzTnVhZg?oc=5",
-        "source": "Digi24",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Cum au schimbat fondurile europene harta infrastructurii în România și ce lipsește încă, după 20 de ani în UE Digi24 Dominic Fritz, la Nădlac: Aici am intrat pentru prima dată în R…",
-        "pubDate": "Fri, 01 Jan 2027 15:14:44 GMT"
-      },
-      {
-        "title": "TVR, în topul preferințelor românilor în noaptea de Revelion. Televiziunea Română s-a clasat pe locul al patrulea în clasamentul audiențelor",
-        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObWFPOXBIdlpXUEVYVlJPc0tCemt5WXZhOTFyLUlMTjFXdmZJRExDNDhnUnV5Uk45VlB3TmZ1d2hBd2FYVUxMcDNjdkpKUFVYWkFDTlhRcGZ1NVA3SFFZUGFCbksxN0U4ZktKMnVfcGMzMUxHRzNab3YwTWlXQ3c4SU9HT0VTMjB5Rnp4S2NfaFlPQ2w5cWdPYjVBSUF5Zm1QTjI3VjE4UnRETzl2cVFEcWRiZWZRUEVfVnZIemFXNnl6aUw4d1dNYXpvSUt4N0JrZmdxUjA5Z0l2SmdfMUV6MlJDQXBGME9LdGlhaGJzZ19oUkpNR0I4TWJhXzhHOWZudWJGQTlHQWxZNUlKWGdIQXI0MA?oc=5",
-        "source": "Mediafax",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "TVR, în topul preferințelor românilor în noaptea de Revelion. Televiziunea Română s-a clasat pe locul al patrulea în clasamentul audiențelor Mediafax 70 de ani de TVR: O poveste ne…",
-        "pubDate": "Fri, 01 Jan 2027 14:10:06 GMT"
-      },
-      {
-        "title": "Google pregătește o actualizare de securitate inclusiv pentru telefoanele Android mai vechi. Ce...",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rd3ZPNWpXLVdscVpxUzZDYjRaZ0hlaV81UEhYSk9VM1RvbWdkRFh3SnNoQmNkc0EtRm9qY0FCM1VTcGpIam51Z2RLc1FFV3RkT3dxRXZoaFQ0bnJFd3QwaFBYUG5EWEtwWHJYbk5HcEjSAXhBVV95cUxNVnJQMWhWTUZoRDhSUVNFTk84U0YtTFNDLTdETkNteGhLOVI3QU5obmpGU2VCWmozZEtTUDdNdXM3ZlE5VEZqcGVFZngzdVBNVENmVmV2dWRXd3BGOGx2X19fWWJ5Y19pckY5a0l4cGp4cW94SlFnUXg?oc=5",
-        "source": "Ziare.com",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Google pregătește o actualizare de securitate inclusiv pentru telefoanele Android mai vechi. Ce... Ziare.com",
-        "pubDate": "Fri, 01 Jan 2027 14:09:41 GMT"
-      },
-      {
-        "title": "Un șofer român de Uber i-a luat unei cliente 26.000 de dolari pentru o cursă de 18 dolari. Cum i-a luat banii",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeDZUMVBybjJ1Ykt0TjdxaXJlV3BOdUZDOU9Ra0xVQ0pELXYwZXdVZ2NZUk5sLXk4OEJyZjQ4cHo3ZU5pUWh3VFZDdlY3MElUY21ERm1STk1lMm5nSG5qVkZSb1FuN2d3ZUJPR1g1VEtsRnVKMXVBV0todUlWTEJlRVdGZXlPWjFWYm95TVR0MFJDMWFOSnFRcFduSWJyVXo5ZDNqSkJ4MElEeUpRbFlPNnRPdERKalNLLUJPR3FNTmdSQmV2YWI1Ull5QnpxSXQzTm5PZWRB?oc=5",
-        "source": "Stirile ProTV",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Un șofer român de Uber i-a luat unei cliente 26.000 de dolari pentru o cursă de 18 dolari. Cum i-a luat banii Stirile ProTVVedeți mai multe titluri și perspective în Știri Google",
-        "pubDate": "Fri, 01 Jan 2027 13:21:01 GMT"
-      },
-      {
-        "title": "Monitoarele de gaming de 240 Hz devin tot mai accesibile. Ce oferă Philips Evnia într-un monitor de 32...",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54d3JPRDBJdXU5ckN1VW1fNmU5MUNBMENhcXp4bEcwM3liZGRySDhyRGdaY1RNRlAxcjdKWTkzZ2t0M0dzVjU5cGlkbjFqU1VtVzIwbE9xaTU0Vng1OHZBcEFXUE93OXFtYXJYVWZncWHSAXhBVV95cUxPelhEeno0T0ltQVlBMDhReVpvekR0LXptWlVhMy1SOEJUdFpTMEtvNmF0TV8yLTdYNGN4aVJxWVlCZVB1RnJOcXc5MXVWNHpmdGdJZ1VEc1NrNjlsblpaLTM2U01ac0RHTXFKWHZMb1dRVGxyRXZUR00?oc=5",
-        "source": "Ziare.com",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Monitoarele de gaming de 240 Hz devin tot mai accesibile. Ce oferă Philips Evnia într-un monitor de 32... Ziare.com",
-        "pubDate": "Fri, 01 Jan 2027 12:56:51 GMT"
+        "pubDate": "Fri, 01 Jan 2027 16:36:38 GMT"
       },
       {
         "title": "Tugan Sokhiev, boicotat la pupitrul Concertului de Anul Nou de la Viena, a transmis mesajul său: \"Eu şi Orchestra Filarmonicii vă dorim pace în lume\"",
@@ -689,14 +713,6 @@
         "pubDate": "Fri, 01 Jan 2027 12:07:11 GMT"
       },
       {
-        "title": "Ucraina și Rusia se acuză de mii de încălcări ale armistițiului de Anul Nou",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNenBuZnV4U2V2WnROblJrU05obnB1WFFhSG1xQzNiVzYtSlltRzJxQnBEQ05KUTJPdlZ1a3J3enZoelFScjA5dXpXZHhsMVFSRlhYei1GOHJPNkx5TjVIc29UbTVHZTRnY0ZjSXZXd0tQVURFc3AzLVh1dzlvbTEtYmxQNVlvWXoySDNqTE5vb2pyQWg5bHRzS0VzUTdiWjkxTTRWWA?oc=5",
-        "source": "HotNews.ro",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Ucraina și Rusia se acuză de mii de încălcări ale armistițiului de Anul Nou HotNews.ro A intrat în vigoare armistiţiul de Anul Nou dintre Rusia şi Ucraina tvrinfo.ro Kyiv Post: Cop…",
-        "pubDate": "Fri, 01 Jan 2027 11:49:57 GMT"
-      },
-      {
         "title": "Noi perspective pentru tratamentul depresiei: o tehnologie permite investigarea mecanismelor moleculare ale bolii direct în ţesutul cerebral uman",
         "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPS2hxS2hsQUM2MEFWUlROaTZZRkFKOVBSRXJzVVByMWlJX2lRdmVTcjVvSnhPNHZ0RHV3bEhMZktVdHFfVERqdnE1U05ueWZjSVUwVzFsNTJIbEpOeXNWVnpaa1hTMDVvV2JPZ3RxQ2ZpVFZUQm5fc2lLNkRmWE1oLTBqeGFCaVlsV21tc2E1em9DQUFHbmxleW1tcXpVNXpOdFp1dFRESTF2OWF5NDlPb0lSWThjR2VNcTdwYTRCVDluOFM5QnRkd2VXZjNxMVAwWFJ0aGNLNTlUcU5QZHp3SVptSV9xTk1uZ3FIMnZMcnBOZWp4RnRTZTlObjZ3REdINTFsNHltdVJtazJZclQtY0J6NE9fdFMwREtOM3hXdjAwZWJvWTNDNGFLSU9PVWtf?oc=5",
         "source": "News.ro",
@@ -705,36 +721,12 @@
         "pubDate": "Fri, 01 Jan 2027 10:47:28 GMT"
       },
       {
-        "title": "Toyota pregătește o transformare pentru una dintre cele mai populare mașini de oraș. Schimbarea ar...",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2X1NwMEJlQUlFQXdXdEx5RnZiTlB5S09nUFFTNzF5QzE1aDl4V3dYSlhWaXoxQWp2QjZ6ZGhGQWFzYmx6Y2twVHdOSTF6dF81RmdNa3dEamxhX0FCbmk2ZDFlb05XWGYxeTE0RHltVWJlQzBH0gF8QVVfeXFMT012VUlWTGtoNkRXU1lZTGtWQzFKRXNSYkVVbWxIMHVRZEFYRFhmRWozTm05WHRSYjRUQUd3cDhYV25oaThXcnFKcHRHMldRSjJXY04tVlcxVlFSVy1MU0s2WXNzczl0OTRKWjMydTQySkpKVTB0aHBLZnBaZw?oc=5",
-        "source": "Ziare.com",
+        "title": "Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTRiWFNhWUNpREdTaF8xQVR6ZlBDeThFWURReHo3N0hVMHBtXzItWlJMMGdjRlpld05GOHc4VzYwaHpzRkZXSXVLUVZJc3RFR2JOX1pKQkZXN29VaGU1VjVHbHRFX2hiQlNlSmJBc3hWMEs3SHZzTkx5VWgyNHZDRjJxZlVBblk0QVI4cWtPQTlscVVTcnV3bkN0X0FGVDlTZS1XR2hrRjh3bzVwRVZFb1NaYzdTem5IeUE?oc=5",
+        "source": "G4Media",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Toyota pregătește o transformare pentru una dintre cele mai populare mașini de oraș. Schimbarea ar... Ziare.com",
-        "pubDate": "Fri, 01 Jan 2027 10:32:31 GMT"
-      },
-      {
-        "title": "Coreea de Sud a exportat anul trecut cât trei PIB-uri ale României și a ajuns al patrulea cel mai mare exportator al lumii",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOT0JvX0VVSElwZ3hIRm91UjQxQ3ZaTUl6Z3BBdFFyelo0b0lKcFoydE1CM0xaeGdzbXFjdS10d0hkWThSdFJLd3BWalVKTW9UOHRYdHBsR0pNNVdXZVBicGxtOTVnOFJ3LUt3dGMyaGg4MzI2X0JSYk1rbDdyWTB4dV9xTEl5SVozaDQ3TXpQMmRjcmdRQjJQS0I4Vm5BOUhGdHB3bXJWNGlvM2dkcTFrV0dqZ19QMER0eU4zcFJXR1g3b3NmbGhMRUFhb2NfdkcyNkV2bnNEVV9idVdaNkZjTy1VcG9kT2p5YXNfOExvSThvU2dNQW14Z3VnaWJ0QQ?oc=5",
-        "source": "Stirile ProTV",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Coreea de Sud a exportat anul trecut cât trei PIB-uri ale României și a ajuns al patrulea cel mai mare exportator al lumii Stirile ProTV Euronews: Boom-ul global al inteligenţei ar…",
-        "pubDate": "Fri, 01 Jan 2027 09:41:21 GMT"
-      },
-      {
-        "title": "Răsturnare de situație de Revelion 2027. Antena 1 învinge Pro TV la nivel național, pentru prima dată de la plecarea lui Dan Negru",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaVZjOHh3U3ZLRm1JRjlYUWVHLWFUS3V6V1MyY1ZES0FYYndOU3dYQ3hkaUdiOGRqdXFmbEFLNUdWWGJIZEIyNkZTWDY0MHBLZmpzdUZkMFUxZHRVQjg3R0wxNHg4c0htNGNrdWt3MXE0d0FXMGZBeU02aUM0cldic3JDZzBsMnFKejFBT0ZEalZXenNERTdWdURSUzltZnp5RmNNcFFlaHZ5a0pLdW9vd1JhN0xsYnlXZW5BLXJKRWp2RUJZMWxPdWpGcUh4UmRxMFhnNDBOZ2k5THQ1R042WUc2QXpMZjByaDYw?oc=5",
-        "source": "HotNews.ro",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Răsturnare de situație de Revelion 2027. Antena 1 învinge Pro TV la nivel național, pentru prima dată de la plecarea lui Dan Negru HotNews.ro AUDIENŢE Revelion 2027. Cea mai strâns…",
-        "pubDate": "Fri, 01 Jan 2027 09:38:16 GMT"
-      },
-      {
-        "title": "Horoscop anul 2027, cu Neti Sandu. Ce schimbări, oportunități și provocări îi așteaptă pe nativii celor 12 zodii",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTFranliTEFzV2lhTmR0Y0xHMWtIODVJcmRUTlg2WlV2b0VWREw2RU12VnQzNVNaOTVQZzk4S3RveU9DVC1nQjlMRDlVM00ybEU4UzVhOVo1NXZhX0FqZ0twMHRnSHFPVktPREJKa3V6QU9YOC1HblRfRGllR0ZWaXlkTy1qeXEyMVFMNkVpcnd0RTJZUlE3Y2o4REx4OVYxUm5IMUR5Y1oya2ZXRkswYmJzM254U09xdFVfSmpDRjVjSkxRdmFlZE9rYlFPUXFaS0lrSURJV1NzamhkSkE?oc=5",
-        "source": "Stirile ProTV",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Horoscop anul 2027, cu Neti Sandu. Ce schimbări, oportunități și provocări îi așteaptă pe nativii celor 12 zodii Stirile ProTV Horoscopul zilei de 1 ianuarie TVR.RO Horoscop anul 2…",
-        "pubDate": "Fri, 01 Jan 2027 08:27:16 GMT"
+        "summary": "Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba G4Media De la Cuba la socialiștii din SUA. Trump redeschide „războiul” împotriva comuniș…",
+        "pubDate": "Fri, 01 Jan 2027 09:43:22 GMT"
       },
       {
         "title": "Bogații lumii își schimbă strategiile în 2027. Sondaj realizat de banca elveţiană UBS în rândul a 111 miliardari",
@@ -765,32 +757,8 @@
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFIzcnp5Vjd2Z194Z09tbzdtcmZDa2htTFNPVk1QNlNSWnhIOFBhaUx5Yl9hRkRfak1zZndvdEF6Y1ExUjRvMTktZ3lWWkxTUTFGdkUtMzJvWTlBTjRIM3c4Z3dzXzdIbnB6UzRFdXVlLU1LVlZzZVFiUHdxTmd5LVVSQVdOdHBtOXFTMHJXTnNCdFNjTzNyT1ZxQklwMXpBWi02RmVFblNval95dmdVMmZkZlbSAb8BQVVfeXFMTVFQX1g3NWtzN1NZQmlRbjFyNkU2ck5BTzFJMVZXYjBhOWNta2hEdkotR044RWtBV0NzckswaWt5ajBPd0c3UERyTUhsUTMwSWdRNzdTV2FJdDEzNVo2MU44eEpCSmlfTWViOWRRVGc0UzVET2NXWGRUemVkMDBOM2EycmdKSFpJRC1UbFJDdEp4dVgxWDZSNVhScXZKUjJjUVN6MXJmRy1JaXhwWllkbTFaQ1h2Z1pFRHNaVXFvWnM?oc=5",
         "source": "Digi24",
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Au fost câștigate marile premii la Loto 6/49 și Joker. Unde s-au jucat biletele Digi24 S-a castigat marele premiu la Loto 6/49 in valoare de peste 13,21 milioane de lei si la Joker…",
+        "summary": "Au fost câștigate marile premii la Loto 6/49 și Joker. Unde s-au jucat biletele Digi24 LOTO. Tragerile speciale de Anul Nou. Extrageri duble la Loto 6/49, Joker și Loto 5/40. Care…",
         "pubDate": "Fri, 01 Jan 2027 07:36:33 GMT"
-      },
-      {
-        "title": "Prognoza politică pentru 2027 - Politologul Cristian Pîrvulescu: „Avem pericolul acaparării cabinetului de către PSD, iar Nicuşor Dan îşi va construi propria formaţiune politică”",
-        "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQY01wdFh1RGpQX3VDYzlTYVo2QWcyVjRCOVBzOHFUb1dhb19vN1dBbTczR3hmbkxmVWhMS3YwNG1mRExFOEhyNnJDZFhaUkhVZ0RnbnRVSzBVNlhMQlY4NHFjVGhBOTlDV3pvTXRnZjZ4Z2ltdGlnMHgtWlIwWmVOUHNveUZrbHJhLVZ1bEZ5dUMtbDdEYTZkQkJGa3BoUDNjZWtmckkxNmVhNUZuY2dpTTQ2dlFxWG5vSHpwYTNjandXc2JOTlpVNy1DaTJFMEhxOXktdi1jSGp3Sjd0Z2h4QXFMaTFTN05oMU40TFc0cTBhS05TRWM4cUhSV1BzSXRPdTh0Z19keGVWckdFb1AwSDNuQ3B2ZVE0ZGUzSU1wWVpnMnBSR1ppQWo0SFNlX2EyYjJ2emVNMEJkTXlxZG12bmRuN2Raa2NYeW9PWEhObmdhc09QVV9F?oc=5",
-        "source": "News.ro",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Prognoza politică pentru 2027 - Politologul Cristian Pîrvulescu: „Avem pericolul acaparării cabinetului de către PSD, iar Nicuşor Dan îşi va construi propria formaţiune politică” N…",
-        "pubDate": "Fri, 01 Jan 2027 07:00:00 GMT"
-      },
-      {
-        "title": "Ce spun evaluările serviciilor secrete americane despre afirmațiile lui Trump privind rachetele Cubei",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT0VSWDRXM1puZmkxT1lNVm5jWEdHLTdMZUcxdjJBQ3VGdDd1Y1ZyTkZKd0NHZXQtRnljSFhwOE9UcTNRUlVEckNCeWRTSjU3SVU1UkNHd0MwZU90bkRsRmhzUWozRDh6NFRwdlVKNHE4OGgzaFhkUUtGbUo4U0wyR3BKTmwwRkRfOWZjLXBDai1rLVZMSzJhR2pCS2lESlBaOFc4UzlZUWpvSno2akM4engxak01SGNPZ3ZDYy1Rc0NFQXByUGhF?oc=5",
-        "source": "HotNews.ro",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "Ce spun evaluările serviciilor secrete americane despre afirmațiile lui Trump privind rachetele Cubei HotNews.ro Serviciile de informații americane nu au găsit dovezi că Havana dez…",
-        "pubDate": "Fri, 01 Jan 2027 06:37:25 GMT"
-      },
-      {
-        "title": "De astăzi, persoanele născute după 1 ianuarie 2009 nu mai pot cumpăra țigări în Marea Britanie",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ0NYUVZoaHZhNWRhQzlHUFNnQUI3Mzdfa2g2NHVvRUs1dUhXWnRUbUhUdnlVS1FFQ0lsMFZCVFVPRzZhLWRBOFhLeDBRS28yN19fakgzQ1NzSGNyZVRJSlNyQmNHVllTZ2RHYVlZQzNNQkFfU1pkaDk5WDBPZm1rZ2NWejZiR0g1Y3JWR1lfcUFqSEVPTnV1c1pOSDRSTGRfWFk1WVh6eVdkZ2JfeWN1SUhfemlQVnBTS1BDTjRn?oc=5",
-        "source": "G4Media",
-        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
-        "summary": "De astăzi, persoanele născute după 1 ianuarie 2009 nu mai pot cumpăra țigări în Marea Britanie G4Media Marea Britanie devine prima țară din Europa în care nimeni dintre cei care fa…",
-        "pubDate": "Fri, 01 Jan 2027 06:08:25 GMT"
       },
       {
         "title": "O anomalie uriașă din câmpul magnetic al Pământului continuă să se extindă. Fenomenul monitorizat...",
@@ -799,6 +767,14 @@
         "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
         "summary": "O anomalie uriașă din câmpul magnetic al Pământului continuă să se extindă. Fenomenul monitorizat... Ziare.com",
         "pubDate": "Thu, 31 Dec 2026 18:08:46 GMT"
+      },
+      {
+        "title": "Sute de milioane de iPhone-uri, în vizorul hackerilor. Atacatorii lucrează în mod accelerat la un cod care exploatează breșe din iOS",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONFJTSHFEZGRETUt3NnlyVUo0QTlCX2RvRTYwZ0gwYWtyMEIyMWxqZzRhTm5Cb1I0Q3pWSmlmRjRNdnMyTjVCaTlIVWFxZzVwMGM5V0tZWmZsMXNGV3ZQQ3BRa3FqaG9pOVI0T3hlWVoySW9fcUgzb0lKWEVGazZJcDZ5eWZ3aE5wdHIzN2hEQlhZdHBYVXM0Q1REcGg5RUI3aFRVYnQwXzFpT0JVcjhPbktRUlRqMzZaS2YyMkFNZjgtVnd3cTAtaWJsaENTb2doWG5jZmwzaEtMbF9JeGRkSnhIcGZFbHp1dzNZU0J3?oc=5",
+        "source": "HotNews.ro",
+        "sourceUrl": "https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro",
+        "summary": "Sute de milioane de iPhone-uri, în vizorul hackerilor. Atacatorii lucrează în mod accelerat la un cod care exploatează breșe din iOS HotNews.ro Cercetătorii avertizează: hackerii f…",
+        "pubDate": "Thu, 31 Dec 2026 17:42:58 GMT"
       },
       {
         "title": "Comunicat de presă - Direcția de Sănătate Publică a Județului Sibiu",
@@ -810,6 +786,126 @@
       }
     ],
     "🇲🇽 Mexico": [
+      {
+        "title": "EU e Israel atacan Irán: Trump confirma ofensiva en Teherán ‘con misiles, aéreos y drones’",
+        "link": "https://www.elfinanciero.com.mx/mundo/2027/01/01/eu-e-israel-atacan-iran-reportan-explosiones-en-teheran-y-otras-ciudades/",
+        "source": "EFE",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Las fuerzas armadas de Estados Unidos e Israel lanzaron este viernes 1 de enero ataques contra múltiples objetivos en Irán.",
+        "pubDate": "Sat, 02 Jan 2027 00:12:14 +0000"
+      },
+      {
+        "title": "Cuba reconoce fabricación de drones en instalaciones bombardeadas por EU: ‘Solo son defensivos’",
+        "link": "https://www.elfinanciero.com.mx/mundo/2027/01/01/cuba-reconoce-fabricacion-de-drones-en-instalaciones-bombardeadas-por-eu-solo-son-defensivos/",
+        "source": "EFE",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Cuba permitió recorrer la Empresa Militar Industrial Granma, bombardeada por Estados Unidos, y mostró los drones que fabrica.",
+        "pubDate": "Fri, 01 Jan 2027 23:40:11 +0000"
+      },
+      {
+        "title": "Trump mueve más tropas: EU prepara segundo ataque a Cuba y nueva ofensiva contra Irán",
+        "link": "https://www.elfinanciero.com.mx/mundo/2027/01/01/trump-mueve-mas-tropas-eu-prepara-segundo-ataque-a-cuba-y-nueva-ofensiva-contra-iran/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Estados Unidos mueve equipo militar ante la posibilidad de atacar nuevamente Cuba.",
+        "pubDate": "Fri, 01 Jan 2027 23:38:49 +0000"
+      },
+      {
+        "title": "Santos cumplirá el contrato de Diógenes Vinicius tras tragedia en lancha",
+        "link": "https://www.elfinanciero.com.mx/deportes/2027/01/01/santos-cumplira-el-contrato-de-diogenes-vinicius-tras-tragedia-en-lancha-sera-mantenido/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "El Santos de Brasil mantendrá los pagos del contrato de Diógenes hasta diciembre de 2028. Su esposa sobrevivió al accidente de lancha en Búzios.",
+        "pubDate": "Fri, 01 Jan 2027 23:32:02 +0000"
+      },
+      {
+        "title": "Los hermanos que fundaron La Esperanza en Iztapalapa y llegaron a abrir una sucursal por mes",
+        "link": "https://www.elfinanciero.com.mx/food-and-drink/2026/12/31/los-hermanos-que-fundaron-la-esperanza-en-iztapalapa/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "De una primera panadería en Iztapalapa a más de 100 sucursales en el país: así fue el crecimiento de Pastelerías La Esperanza, fundada por los hermanos Juampérez Barberena.",
+        "pubDate": "Fri, 01 Jan 2027 23:31:54 +0000"
+      },
+      {
+        "title": "EU acusa a Cuba de adquirir drones tras la captura de Maduro: ‘Tiene la capacidad de amenazar’",
+        "link": "https://www.elfinanciero.com.mx/mundo/2027/01/01/eu-acusa-a-cuba-de-adquirir-drones-tras-la-captura-de-maduro-tiene-la-capacidad-de-amenazar/",
+        "source": "EFE",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Cuba buscó adquirir drones con mayor urgencia tras la operación militar para capturar a Nicolás Maduro en Venezuela.",
+        "pubDate": "Fri, 01 Jan 2027 23:18:23 +0000"
+      },
+      {
+        "title": "Muere Louis Pérez, cofundador de Los Lobos e intérprete de ‘La Bamba’, a los 73 años",
+        "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/31/muere-louis-perez-cofundador-de-los-lobos-a-los-73-anos/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Perfil de Louie Pérez: trayectoria como cofundador de Los Lobos, compositor de “La Bamba”, letrista, músico y artista visual.",
+        "pubDate": "Fri, 01 Jan 2027 23:16:28 +0000"
+      },
+      {
+        "title": "Muere el futbolista Arthur Sales a los 24 años, tras choque de cabeza en entrenamiento",
+        "link": "https://www.elfinanciero.com.mx/deportes/2027/01/01/muere-arthur-sales-delantero-brasileno-tras-choque-de-cabeza-en-entrenamiento/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Arthur Sales, delantero brasileño del Mamelodi Sundowns, murió a los 24 años tras sufrir un accidente durante un entrenamiento en Sudáfrica.",
+        "pubDate": "Fri, 01 Jan 2027 23:10:55 +0000"
+      },
+      {
+        "title": "¡Saca las cobijas! CDMX activa doble alerta por frío para el sábado 2 de enero",
+        "link": "https://www.elfinanciero.com.mx/cdmx/2027/01/01/saca-las-cobijas-cdmx-activa-doble-alerta-por-frio-para-el-sabado-2-de-enero/",
+        "source": "El Financiero",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "La Secretaría de Gestión Integral de Riesgos y Protección Civil activó este viernes 1 de enero la doble alerta por frío para la madrugada y mañana del sábado 2 de enero.",
+        "pubDate": "Fri, 01 Jan 2027 22:45:38 +0000"
+      },
+      {
+        "title": "Activan contingencia ambiental y Doble Hoy No Circula en CDMX y Edomex: ¿Qué autos no salen este sábado?",
+        "link": "https://www.elfinanciero.com.mx/cdmx/2027/01/01/doble-hoy-no-circula-para-el-sabado-activan-contingencia-ambiental-regional-en-cdmx-y-edomex/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Se activó la contingencia ambiental debido a que se registró un valor de 220.7 de partículas PM10 en la estación Villa de las Flores, ubicada en Coacalco de Berriozábal, Edomex.",
+        "pubDate": "Fri, 01 Jan 2027 22:05:08 +0000"
+      },
+      {
+        "title": "México libra la ‘lista gris’ del GAFI: ‘Hubiera sido un problema enorme que el socio de EU terminara ahí’",
+        "link": "https://www.elfinanciero.com.mx/nacional/2027/01/01/mexico-libra-la-lista-gris-del-gafi-hubiera-sido-un-problema-enorme-que-el-socio-de-eu-terminara-ahi/",
+        "source": "Bloomberg",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Así comenzó la campaña de México para convencer al Grupo de Acción Financiera Internacional (GAFI) de no entrar a su lista gris.",
+        "pubDate": "Fri, 01 Jan 2027 21:01:50 +0000"
+      },
+      {
+        "title": "Crisis de combustible en Cuba retrasa la llegada de ayuda vital desde Florida",
+        "link": "https://www.elfinanciero.com.mx/mundo/2027/01/01/crisis-de-combustible-en-cuba-retrasa-la-llegada-de-ayuda-vital-desde-florida/",
+        "source": "Bloomberg/ Maya Averbuch, Fabiola Zerpa y Michael Smith",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Migrantes cubanos de Florida salieron a las calles para celebrar el ataque aéreo de EU",
+        "pubDate": "Fri, 01 Jan 2027 20:44:50 +0000"
+      },
+      {
+        "title": "Demandan a Andrea Bocelli por robo de pertenencias valuado en más de 500 mil dólares",
+        "link": "https://www.elfinanciero.com.mx/espectaculos/2027/01/01/demandan-a-andrea-bocelli-por-robo-de-pertenencias-valuado-en-mas-de-500-mil-dolares/",
+        "source": "Redacción",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Andrea Bocelli enfrenta una demanda en EU por el presunto robo de joyas, relojes y otros bienes valuados en más de 535 mil dólares en una villa de Italia.",
+        "pubDate": "Fri, 01 Jan 2027 20:24:40 +0000"
+      },
+      {
+        "title": "Explota camión de mudanzas en una calle de Nueva York; hay al menos 8 lesionados",
+        "link": "https://www.elfinanciero.com.mx/mundo/2027/01/01/explota-camion-de-mudanzas-en-una-calle-de-nueva-york-hay-al-menos-8-lesionados/",
+        "source": "AP",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "Las lesiones se produjeron cuando el camión de mudanzas explotó en Manhattan.",
+        "pubDate": "Fri, 01 Jan 2027 20:07:38 +0000"
+      },
+      {
+        "title": "Fascinación de Trump por Cuba comenzó con el sueño de construir un complejo de golf: ‘Es un buen negocio’",
+        "link": "https://www.elfinanciero.com.mx/mundo/2027/01/01/fascinacion-de-trump-por-cuba-comenzo-con-el-sueno-de-construir-un-complejo-de-golf-es-un-buen-negocio/",
+        "source": "Bloomberg",
+        "sourceUrl": "https://www.elfinanciero.com.mx",
+        "summary": "En 1999, Trump, entonces promotor inmobiliario y operador de casinos en Nueva Jersey, habló de abrir uno de sus hoteles emblemáticos en La Habana.",
+        "pubDate": "Fri, 01 Jan 2027 18:49:55 +0000"
+      },
       {
         "title": "Pensión Bienestar 2027: ¿Cuándo cae el primer pago y quiénes recibirán un aumento?",
         "link": "https://www.elfinanciero.com.mx/nacional/2027/01/01/pension-bienestar-2027-cuando-cae-el-primer-pago-y-quienes-recibiran-un-aumento/",
@@ -841,14 +937,6 @@
         "sourceUrl": "https://www.elfinanciero.com.mx",
         "summary": "El PRI solicitó el retiro de 60 promocionales de radio y televisión bajo el argumento de que Morena se atribuyó programas",
         "pubDate": "Fri, 01 Jan 2027 16:35:26 +0000"
-      },
-      {
-        "title": "¿Doble Hoy No Circula para el sábado? Activan contingencia ambiental regional en CDMX y Edomex",
-        "link": "https://www.elfinanciero.com.mx/cdmx/2027/01/01/doble-hoy-no-circula-para-el-sabado-activan-contingencia-ambiental-regional-en-cdmx-y-edomex/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Se activó la contingencia ambiental debido a que se registró un valor de 220.7 de partículas PM10 en la estación Villa de las Flores, ubicada en Coacalco de Berriozábal, Edomex.",
-        "pubDate": "Fri, 01 Jan 2027 16:33:56 +0000"
       },
       {
         "title": "2027 será un año de maratones: Las series más esperadas de Netflix, HBO Max y más",
@@ -897,118 +985,6 @@
         "sourceUrl": "https://www.elfinanciero.com.mx",
         "summary": "La historia, la antropología y la sociología de la alimentación nos ofrecen herramientas para reconocer en nuestras costumbres aspectos de la vida social.",
         "pubDate": "Fri, 01 Jan 2027 03:03:00 +0000"
-      },
-      {
-        "title": "Calendario deportivo 2027: ¿Cuáles son los eventos más importantes del año para México y el mundo?",
-        "link": "https://www.elfinanciero.com.mx/deportes/2026/12/31/calendario-deportivo-2027-cuales-son-los-eventos-mas-importantes-del-ano-para-mexico-y-el-mundo/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Consulta el cronograma 2027 por disciplina: fechas, sedes, fases de competencia y torneos clasificatorios rumbo a los Juegos Olímpicos de Los Ángeles 2028.",
-        "pubDate": "Fri, 01 Jan 2027 02:00:00 +0000"
-      },
-      {
-        "title": "Muere Louis Pérez, cofundador de Los Lobos, a los 73 años",
-        "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/31/muere-louis-perez-cofundador-de-los-lobos-a-los-73-anos/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Perfil de Louie Pérez: trayectoria como cofundador de Los Lobos, compositor de “La Bamba”, letrista, músico y artista visual.",
-        "pubDate": "Fri, 01 Jan 2027 01:37:14 +0000"
-      },
-      {
-        "title": "Netanyahu no se rinde: Convoca otra protesta en Tel Aviv contra el gobierno de Israel",
-        "link": "https://www.elfinanciero.com.mx/mundo/2026/12/31/netanyahu-no-se-rinde-convoca-otra-protesta-en-tel-aviv-contra-el-gobierno-de-israel/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Netanyahu llamó a sus seguidores a mantener las protestas contra el Gobierno de Israel, después de disturbios que dejaron 31 policías heridos y 100 detenidos.",
-        "pubDate": "Fri, 01 Jan 2027 00:45:12 +0000"
-      },
-      {
-        "title": "Los hermanos que fundaron La Esperanza en Iztapalapa y llegaron a abrir una sucursal por mes",
-        "link": "https://www.elfinanciero.com.mx/food-and-drink/2026/12/31/los-hermanos-que-fundaron-la-esperanza-en-iztapalapa/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "De una primera panadería en Iztapalapa a más de 100 sucursales en el país: así fue el crecimiento de Pastelerías La Esperanza, fundada por los hermanos Juampérez Barberena.",
-        "pubDate": "Fri, 01 Jan 2027 00:39:40 +0000"
-      },
-      {
-        "title": "Con Gobierno de Delfina Gómez, la México–Cuautla estrena 16 kilómetros de pavimento tras décadas de deterioro",
-        "link": "https://www.elfinanciero.com.mx/edomex/2026/12/31/con-gobierno-de-delfina-gomez-la-mexicocuautla-estrena-16-kilometros-de-pavimento-tras-decadas-de-deterioro/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Las obras en la México-Cuautla incluyen repavimentación, señalamiento vial y complementarias.",
-        "pubDate": "Fri, 01 Jan 2027 00:25:57 +0000"
-      },
-      {
-        "title": "La carrera de la IA llega al espacio: Nvidia y Starcloud avanzan con proyecto de 88 mil satélites",
-        "link": "https://www.elfinanciero.com.mx/mundo/2026/12/31/la-carrera-de-la-ia-llega-al-espacio-nvidia-y-starcloud-avanzan-con-proyecto-de-88-mil-satelites/",
-        "source": "EFE",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Estados Unidos concedió la autorización a Starcloud, una ‘startup’ respaldada por Nvidia, para operar una constelación de centros de datos en el espacio.",
-        "pubDate": "Fri, 01 Jan 2027 00:23:23 +0000"
-      },
-      {
-        "title": "Violencia empaña el Año Nuevo en Sinaloa: Refuerzos militares y homicidios marcan a Mazatlán",
-        "link": "https://www.elfinanciero.com.mx/estados/2026/12/31/violencia-empana-el-ano-nuevo-en-sinaloa-refuerzos-militares-y-homicidios-marcan-a-mazatlan/",
-        "source": "AP",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "3 mil miltares fueron enviados a Mazatlán para combatir a los grupos delincuenciales.",
-        "pubDate": "Fri, 01 Jan 2027 00:06:10 +0000"
-      },
-      {
-        "title": "Triste Año Nuevo en Ciudad de Halloween: Muere Caroline Thompson, guionista de ‘El extraño mundo de Jack’",
-        "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/31/muere-caroline-thompson-guionista-de-el-extrano-mundo-de-jack-a-los-70-anos/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Caroline Thompson, guionista de El extraño mundo de Jack y El joven manos de tijera, murió a los 70 años por complicaciones de ELA.",
-        "pubDate": "Fri, 01 Jan 2027 00:06:09 +0000"
-      },
-      {
-        "title": "‘No se nos olvida’: Monreal recuerda la presidencia del INE y otros pendientes legislativos para 2027",
-        "link": "https://www.elfinanciero.com.mx/nacional/2026/12/31/no-se-nos-olvida-monreal-recuerda-la-presidencia-del-ine-y-otros-pendientes-legislativos-para-2027/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "La presidencia del INE continúa sin definirse. Monreal aseguró que la Cámara de Diputados espera la resolución del Tribunal Electoral.",
-        "pubDate": "Thu, 31 Dec 2026 23:37:42 +0000"
-      },
-      {
-        "title": "Desaparece en Michoacán ‘El Botillo’, hijo de ‘El Botox’, fundador de Los Blancos de Troya",
-        "link": "https://www.elfinanciero.com.mx/estados/2026/12/31/desaparece-en-michoacan-el-botillo-hijo-de-el-botox-fundador-de-los-blancos-de-troya/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "César Alejandro Sepúlveda Valencia, ‘El Botillo’, hijo de ‘El Botox’, fue reportado como desaparecido en Apatzingán, Michoacán.",
-        "pubDate": "Thu, 31 Dec 2026 22:51:51 +0000"
-      },
-      {
-        "title": "Bolsa Mexicana gana terreno frente a Wall Street: Así cerraron los mercados este 2026",
-        "link": "https://www.elfinanciero.com.mx/mercados/2026/12/31/bmv-wall-street-hoy-31-de-diciembre-de-2026/",
-        "source": "Ander Ahuad Bayona",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Los mercados accionarios concluyeron 2026 con ganancias moderadas tras un arranque sólido que perdió fuerza en los últimos meses ante el escepticismo sobre el gasto en inteligencia…",
-        "pubDate": "Thu, 31 Dec 2026 22:50:03 +0000"
-      },
-      {
-        "title": "Sheinbaum festeja con ‘Rollo’ el Año Nuevo: ‘Estoy segura de que este 2027 nos va a ir muy bien’",
-        "link": "https://www.elfinanciero.com.mx/nacional/2026/12/31/sheinbaum-festeja-con-rollo-el-ano-nuevo-estoy-segura-de-que-este-2027-nos-va-a-ir-muy-bien/",
-        "source": "Redacción",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "La presidenta Claudia Sheinbaum compartió este jueves 31 de diciembre un mensaje de fin de año desde Palacio Nacional.",
-        "pubDate": "Thu, 31 Dec 2026 22:31:33 +0000"
-      },
-      {
-        "title": "Trump no descansa en Año Nuevo: Subirá a 35% los aranceles a autos y autopartes fabricados en Canadá",
-        "link": "https://www.elfinanciero.com.mx/mundo/2026/12/31/trump-no-descansa-en-ano-nuevo-subira-a-35-los-aranceles-a-autos-y-autopartes-fabricados-en-canada/",
-        "source": "Alicia Diaz / Bloomberg",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "El presidente Donald Trump afirmó que planea aumentar a 35 por ciento los aranceles a los vehículos y autopartes fabricados en Canadá.",
-        "pubDate": "Thu, 31 Dec 2026 22:26:34 +0000"
-      },
-      {
-        "title": "De Elon Musk a Bernard Arnault: Los multimillonarios que ganaron y perdieron fortunas en 2026",
-        "link": "https://www.elfinanciero.com.mx/economia/2026/12/31/de-elon-musk-a-bernard-arnault-los-multimillonarios-que-ganaron-y-perdieron-fortunas-en-2026/",
-        "source": "Bloomberg",
-        "sourceUrl": "https://www.elfinanciero.com.mx",
-        "summary": "Elon Musk sumó 323 mil millones de dólares a su fortuna en 2026, mientras Larry Ellison perdió 90 mil millones. Conoce a los ganadores y perdedores de 2026.",
-        "pubDate": "Thu, 31 Dec 2026 22:09:26 +0000"
       }
     ]
   }
